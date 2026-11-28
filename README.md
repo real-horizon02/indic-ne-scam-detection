@@ -29,6 +29,7 @@ This repository contains the dataset, code, experimental pipelines, diagnostic a
 │   ├── real_world/                              # Real-world evaluation data (reproducible via scripts)
 │   └── DATASHEET.md                             # Comprehensive dataset documentation
 ├── figures/                                     # Publication figures (PNG, 300 DPI)
+│   ├── fig1_study_design.png                    # End-to-end experimental study design flowchart
 │   └── data/                                    # Underlying CSV data for all figures
 ├── notebooks/
 │   └── 5lang_study.ipynb                        # End-to-end interactive exploration notebook
@@ -41,6 +42,9 @@ This repository contains the dataset, code, experimental pipelines, diagnostic a
 │   ├── diagnostics/                             # Split validation, audit summaries, and LaBSE embeddings
 │   └── s9_real_world/                           # Real-world test predictions, FPRs, and data reports
 ├── scripts/                                     # Standalone reproducible execution scripts (S0-S9, data builders)
+├── supplementary/                               # Supplementary materials (Tables S1 and S2 in DOCX format)
+│   ├── Table_S1_sources.docx                    # Complete inventory of N = 42 grounding incident sources
+│   └── Table_S2_examples.docx                   # Verbatim representative synthetic examples across 20 categories
 ├── src/                                         # Core library (models, features, data loaders, evaluation)
 ├── .gitignore                                   # Release exclusions
 ├── CHECKSUMS.txt                                # SHA-256 verification hashes for all data and prediction files
@@ -145,8 +149,12 @@ python scripts/s9_real_world.py
 python scripts/generate_s9_figures.py
 
 # 13. Generate all publication figures and summary tables
+python scripts/generate_fig1_design.py
 python scripts/generate_figures.py
 python scripts/generate_paper_outputs.py
+
+# 14. Generate supplementary materials (DOCX tables)
+python scripts/make_supplementary.py
 ```
 
 ---
