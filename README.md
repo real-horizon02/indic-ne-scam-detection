@@ -40,7 +40,7 @@ This repository contains the dataset, code, experimental pipelines, diagnostic a
 │   ├── tables/                                  # Metric summaries, bootstrap CIs, and benchmark tables
 │   ├── diagnostics/                             # Split validation, audit summaries, and LaBSE embeddings
 │   └── s9_real_world/                           # Real-world test predictions, FPRs, and data reports
-├── scripts/                                     # Standalone reproducible execution scripts (S0-S9)
+├── scripts/                                     # Standalone reproducible execution scripts (S0-S9, data builders)
 ├── src/                                         # Core library (models, features, data loaders, evaluation)
 ├── .gitignore                                   # Release exclusions
 ├── CHECKSUMS.txt                                # SHA-256 verification hashes for all data and prediction files
@@ -139,6 +139,7 @@ python scripts/s7_errors.py
 python scripts/s8_efficiency.py
 
 # 12. Experiment S9: Real-world out-of-domain false-alarm audit & quoted incident cases
+# (Sampling was conducted using scripts/s9_build_real_legit.py; evaluation uses processed data)
 python scripts/s9_prepare_real.py
 python scripts/s9_real_world.py
 python scripts/generate_s9_figures.py
@@ -157,6 +158,25 @@ To assess model vulnerability to false alarms in practical deployments, Experime
 - **High Specificity Models:** The Character-level CNN (`Char-CNN`) and Regularised Linear Model (`TF-IDF + LR`) generalize robustly to real-world legitimate text, achieving low pooled false-positive rates of **1.66% $\pm$ 1.17%** (95% cluster CI: [1.24%, 2.14%]) and **1.67% $\pm$ 1.43%** (95% cluster CI: [1.19%, 2.20%]) at the fixed 0.5 decision threshold.
 - **Shortcut Failure:** Surface formatting models (`Format-XGB`) collapse on real text (FPR **38.75% $\pm$ 21.35%**), demonstrating that real-world sentences are substantially longer (median 80–143 chars vs. 32–49 in synthetic chat) and carry normal punctuation that shallow models confuse with scam formatting.
 - **Quoted Incident Case Study:** Of 4 fraud passages quoted as messages or examples (`REAL_NE_001`–`003`, `005`), flagged: CNN 1, LR 3, Format-XGB 2, TF-IDF XGB 2. Of 5 partial or generic fraud passages (`004`, `006`–`009`): CNN 2, LR 2, Format-XGB 1, TF-IDF XGB 0. Of 10 advisories (`010`–`019`): CNN 0, LR 1, Format-XGB 9, TF-IDF XGB 7. The sample set is too small to estimate recall, and models cannot be claimed to reliably detect real scams or preserve advisories across all architectures.
+
+### Real-World Data Sampling Script (`scripts/s9_build_real_legit.py`)
+
+The 2,500 real legitimate sentences evaluated in Experiment S9 were sampled using `scripts/s9_build_real_legit.py` with the command:
+
+```bash
+python scripts/s9_build_real_legit.py --per-language 500 --seed 42 --out data/real_world/legit_test.csv
+```
+
+- **Data Sources:**
+  - **Nagamese:** *Nagamese Khobor* (`https://nagamesekhobor.com`, regional news)
+  - **Khasi:** *Mawphor* (`https://mawphor.com`, regional news)
+  - **Nepali:** *Online Khabar* (`https://www.onlinekhabar.com`, regional news)
+  - **Mizo:** *MWirelabs/mizo-language-corpus-4M* (Hugging Face, CC BY 4.0)
+  - **Romanised Meiteilon:** *MWirelabs/meitei-monolingual-corpus* (Hugging Face, CC BY-SA 4.0; romanised from Bengali script via rule-based transliteration)
+- **Provenance & Sampling Caveats:**
+  - **Dynamic Web Corpora:** News sites change continuously over time; a rerun of this script may not return the exact same 2,500 sentences harvested for this benchmark.
+  - **Meiteilon Romanisation:** The rule-based Bengali-to-Latin transliteration is an algorithmic approximation and has not yet been verified by a native Meiteilon speaker.
+  - **Quoted Incident Passages:** The 19 press-quoted incident passages (`quoted_cases.csv`) are copyright-protected, are not redistributed with this repository, and `s9_build_real_legit.py` does not harvest or rebuild them (they were curated separately for qualitative exploratory case analysis).
 
 ---
 
