@@ -11,7 +11,7 @@ This repository contains the dataset, code, experimental pipelines, diagnostic a
 > All message texts in the primary training corpus are synthetic, template-generated examples modelled after publicly documented cybercrime advisories, police alerts, and financial fraud incident reports. No real-world private communications or personal data were harvested or redistributed.
 > 
 > - **Grounding Incident Sources:** URLs provided in `data/SOURCES.csv` document the real-world advisories used to model fraud templates, not direct message texts.
-> - **Language Review Status:** Nepali (`ne`) text has been author-checked. The remaining four language varieties—Khasi (`kha`), Mizo (`lus`), Romanised Meiteilon (`mni_rom`), and Nagamese (`nag`)—are marked **provisional** pending formal community review.
+> - **Language Review Status:** Nepali (`ne`) text has been author-checked. The remaining four language varieties—Khasi (`kha`), Mizo (`lus`), Romanised Meiteilon (`mni_rom`), and Nagamese (`nag`)—are marked **provisional** pending formal community review. Note that author-checked is not the same as independent rating; formal evaluation by independent native raters is awaiting field completion across all five varieties (tracked in `results/tables/annotation_scoring_status.json`).
 > - **Defensive Research Scope:** This dataset and benchmark suite are released exclusively for academic research into low-resource NLP robustness, transfer learning, and fraud detection defenses.
 
 ---
@@ -57,12 +57,14 @@ The deduplicated release corpus (`data/processed/dedup_v2.parquet`) contains **1
 
 | Language Variety | Code | Script | Review Status | Samples | Legit (0) | Fraud (1) |
 | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
-| **Mizo** | `lus` | Latin | Provisional | 3,308 | 2,059 | 1,249 |
-| **Nagamese** | `nag` | Latin / Romanised | Provisional | 3,237 | 2,042 | 1,195 |
-| **Nepali** | `ne` | Devanagari | Author-checked | 2,669 | 1,675 | 994 |
-| **Meiteilon** | `mni_rom` | Latin / Romanised | Provisional | 2,429 | 1,515 | 914 |
-| **Khasi** | `kha` | Latin | Provisional | 2,200 | 1,379 | 821 |
+| **Khasi** | `kha` | Latin | Provisional | 2,200 | 1,189 | 1,011 |
+| **Mizo** | `lus` | Latin | Provisional | 3,308 | 2,158 | 1,150 |
+| **Meiteilon** | `mni_rom` | Latin / Romanised | Provisional | 2,429 | 1,459 | 970 |
+| **Nagamese** | `nag` | Latin / Romanised | Provisional | 3,237 | 2,076 | 1,161 |
+| **Nepali** | `ne` | Devanagari | Author-checked* | 2,669 | 1,788 | 881 |
 | **Total** | | | | **13,843** | **8,670** | **5,173** |
+
+\* *Author-checked indicates internal inspection by the authors; it is not the same as independent rating, which is awaiting field completion across all varieties (tracked in `results/tables/annotation_scoring_status.json`).*
 
 - **Channel Distribution:** WhatsApp (10,047), SMS (3,207), Call Transcript (336), Social Media Post (253).
 - For complete column definitions, label semantics, template families, and potential confounders, see [data/DATASHEET.md](data/DATASHEET.md).
@@ -151,7 +153,7 @@ To assess model vulnerability to false alarms in practical deployments, Experime
 
 - **High Specificity Models:** The Character-level CNN (`Char-CNN`) and Regularised Linear Model (`TF-IDF + LR`) generalize robustly to real-world legitimate text, achieving low pooled false-positive rates of **1.66% $\pm$ 1.17%** (95% cluster CI: [1.24%, 2.14%]) and **1.67% $\pm$ 1.43%** (95% cluster CI: [1.19%, 2.20%]) at the fixed 0.5 decision threshold.
 - **Shortcut Failure:** Surface formatting models (`Format-XGB`) collapse on real text (FPR **38.75% $\pm$ 21.35%**), demonstrating that real-world sentences are substantially longer (median 80–143 chars vs. 32–49 in synthetic chat) and carry normal punctuation that shallow models confuse with scam formatting.
-- **Incident Detection:** In the case study of documented fraud incidents (`quoted_cases.csv`), models successfully flagged real extortion and electricity bill scams (e.g. `REAL_NE_001` flagged with 93.8% probability by Char-CNN and 90.6% by LR) while preserving official police warnings below the fraud threshold.
+- **Quoted Incident Case Study:** Of 4 fraud passages quoted as messages or examples (`REAL_NE_001`–`003`, `005`), flagged: CNN 1, LR 3, Format-XGB 2, TF-IDF XGB 2. Of 5 partial or generic fraud passages (`004`, `006`–`009`): CNN 2, LR 2, Format-XGB 1, TF-IDF XGB 0. Of 10 advisories (`010`–`019`): CNN 0, LR 1, Format-XGB 9, TF-IDF XGB 7. The sample set is too small to estimate recall, and models cannot be claimed to reliably detect real scams or preserve advisories across all architectures.
 
 ---
 
