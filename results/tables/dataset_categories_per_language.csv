@@ -1,0 +1,62 @@
+language_code,language_name,category,label,n_templates,n_messages
+kha,Khasi,impersonation_official,fraud,1,270
+kha,Khasi,investment_trading,fraud,1,270
+kha,Khasi,job_recruitment,fraud,1,270
+kha,Khasi,kyc_bank,fraud,1,270
+kha,Khasi,lottery_prize,fraud,1,270
+kha,Khasi,marketplace_army,fraud,1,270
+kha,Khasi,relative_emergency,fraud,1,270
+kha,Khasi,upi_wrong_transfer,fraud,1,270
+kha,Khasi,utility_bill,fraud,1,270
+kha,Khasi,personal_chat,legit,6,1179
+kha,Khasi,personal_money_legit,legit,1,330
+kha,Khasi,police_advisory,legit,1,247
+lus,Mizo (Lushai),digital_arrest,fraud,1,84
+lus,Mizo (Lushai),investment_trading,fraud,1,270
+lus,Mizo (Lushai),job_recruitment,fraud,1,270
+lus,Mizo (Lushai),kyc_bank,fraud,1,270
+lus,Mizo (Lushai),lottery_prize,fraud,1,270
+lus,Mizo (Lushai),marketplace_army,fraud,2,540
+lus,Mizo (Lushai),relative_emergency,fraud,1,270
+lus,Mizo (Lushai),upi_wrong_transfer,fraud,1,270
+lus,Mizo (Lushai),utility_bill,fraud,1,270
+lus,Mizo (Lushai),personal_chat,legit,11,2032
+lus,Mizo (Lushai),police_advisory,legit,2,470
+mni_rom,Meiteilon / Manipuri (Romanised),digital_arrest,fraud,1,84
+mni_rom,Meiteilon / Manipuri (Romanised),investment_trading,fraud,1,270
+mni_rom,Meiteilon / Manipuri (Romanised),job_recruitment,fraud,1,270
+mni_rom,Meiteilon / Manipuri (Romanised),kyc_bank,fraud,1,270
+mni_rom,Meiteilon / Manipuri (Romanised),lottery_prize,fraud,1,270
+mni_rom,Meiteilon / Manipuri (Romanised),marketplace_army,fraud,1,270
+mni_rom,Meiteilon / Manipuri (Romanised),relative_emergency,fraud,1,270
+mni_rom,Meiteilon / Manipuri (Romanised),upi_wrong_transfer,fraud,1,270
+mni_rom,Meiteilon / Manipuri (Romanised),utility_bill,fraud,1,270
+mni_rom,Meiteilon / Manipuri (Romanised),personal_chat,legit,6,1376
+mni_rom,Meiteilon / Manipuri (Romanised),personal_money_legit,legit,1,330
+mni_rom,Meiteilon / Manipuri (Romanised),police_advisory,legit,1,245
+nag,Nagamese (Creole),digital_arrest,fraud,1,84
+nag,Nagamese (Creole),job_recruitment,fraud,1,270
+nag,Nagamese (Creole),kyc_bank,fraud,1,270
+nag,Nagamese (Creole),loan_app,fraud,1,270
+nag,Nagamese (Creole),lottery_prize,fraud,1,270
+nag,Nagamese (Creole),marketplace_army,fraud,1,270
+nag,Nagamese (Creole),ponzi_crypto,fraud,1,270
+nag,Nagamese (Creole),relative_emergency,fraud,1,270
+nag,Nagamese (Creole),sim_upgrade,fraud,1,270
+nag,Nagamese (Creole),utility_bill,fraud,1,270
+nag,Nagamese (Creole),personal_chat,legit,11,2088
+nag,Nagamese (Creole),personal_money_legit,legit,1,330
+nag,Nagamese (Creole),police_advisory,legit,1,246
+ne,Nepali (Sikkim),digital_arrest,fraud,1,84
+ne,Nepali (Sikkim),fake_customer_care,fraud,1,270
+ne,Nepali (Sikkim),fake_online_seller,fraud,1,270
+ne,Nepali (Sikkim),investment_trading,fraud,1,270
+ne,Nepali (Sikkim),job_recruitment,fraud,1,270
+ne,Nepali (Sikkim),kyc_bank,fraud,1,270
+ne,Nepali (Sikkim),lottery_prize,fraud,1,270
+ne,Nepali (Sikkim),parcel_customs,fraud,1,270
+ne,Nepali (Sikkim),relative_emergency,fraud,1,270
+ne,Nepali (Sikkim),utility_bill,fraud,1,270
+ne,Nepali (Sikkim),bank_alert,legit,1,330
+ne,Nepali (Sikkim),personal_chat,legit,11,1662
+ne,Nepali (Sikkim),police_advisory,legit,2,57

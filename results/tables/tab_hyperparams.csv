@@ -1,0 +1,22 @@
+Parameter,Value
+Seeds,"[42, 43, 44]"
+Validation Holdout,15% of families inside training fold
+Classification Threshold,"0.50 (fixed, uncalibrated)"
+LR C Grid,"[0.1, 1.0, 10.0]"
+LR TF-IDF,"word (1,2) + char_wb (2,5), sublinear_tf, min_df=2"
+XGBoost Trees,300
+XGBoost Max Depth,6
+XGBoost Learning Rate,0.1
+XGBoost Device,cuda
+CNN Embedding Dim,64
+CNN Channels,256
+CNN Kernels,"[3, 4, 5]"
+CNN Max Characters,256
+CNN Batch Size,256
+CNN Epochs,15
+CNN Optimizer / LR,Adam / 0.001
+Transformer Max Length,128
+Transformer Batch Size,32
+Transformer Optimizer / LR,AdamW / 2e-05
+Transformer Warmup / WD,6% / 0.01
+Transformer Epochs / Precision,5 / bf16

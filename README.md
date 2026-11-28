@@ -1,0 +1,135 @@
+# indic-ne-scam-detection: Scam Detection in Low-Resource Northeast Indian Languages
+
+[![License: MIT](https://img.shields.io/badge/Code_License-MIT-yellow.svg)](LICENSE)
+[![License: CC BY 4.0](https://img.shields.io/badge/Data_License-CC_BY_4.0-lightgrey.svg)](LICENSE-DATA)
+[![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)](requirements.txt)
+
+This repository contains the dataset, code, experimental pipelines, diagnostic audits, and baseline evaluation results for scam detection in five low-resource Northeast Indian language varieties.
+
+> [!IMPORTANT]
+> **Synthetic Data & Responsible Use Notice:**
+> All message texts in this corpus are synthetic, template-generated examples modelled after publicly documented cybercrime advisories, police alerts, and financial fraud incident reports. No real-world private communications or personal data were harvested or redistributed.
+> 
+> - **Grounding Incident Sources:** URLs provided in data/SOURCES.csv document the real-world advisories used to model fraud templates, not direct message texts.
+> - **Language Review Status:** Nepali (
+e) text has been author-checked. The remaining four language varieties—Khasi (kha), Mizo (lus), Romanised Meiteilon (mni_rom), and Nagamese (
+ag)—are marked **provisional** pending formal community review.
+> - **Defensive Research Scope:** This dataset and benchmark suite are released exclusively for academic research into low-resource NLP robustness, transfer learning, and fraud detection defenses.
+---
+## Repository Structure
+
+```text
+├── data/
+│   ├── NE_FraudText_v2_5langs_with_sources.csv  # Full synthetic corpus
+│   ├── SOURCES.csv                              # Grounding advisory sources
+│   ├── processed/
+│   │   └── dedup_v2.parquet                     # Deduplicated evaluation corpus (13,843 samples)
+│   ├── annotation_sheets/                       # Blank and review sheets for native rating
+│   └── DATASHEET.md                             # Comprehensive dataset documentation
+├── figures/                                     # Publication figures (PNG)
+│   └── data/                                    # Underlying CSV data for all figures
+├── notebooks/
+│   └── 5lang_study.ipynb                        # End-to-end interactive exploration notebook
+├── results/
+│   ├── preds/                                   # Out-of-fold prediction files across all experiments
+│   ├── tables/                                  # Metric summaries, bootstrap CIs, and benchmark tables
+│   └── diagnostics/                             # Split validation, audit summaries, and LaBSE embeddings
+├── scripts/                                     # Standalone reproducible execution scripts
+├── src/                                         # Core library (models, features, data loaders, evaluation)
+├── .gitignore                                   # Release exclusions
+├── CHECKSUMS.txt                                # SHA-256 verification hashes for all data and prediction files
+├── CITATION.cff                                 # Machine-readable citation metadata (CFF 1.2.0)
+├── LICENSE                                      # MIT License for codebase
+├── LICENSE-DATA                                 # CC BY 4.0 License for dataset and artifacts
+├── REFERENCES.md                                # Citations for foundational models and tools
+├── requirements.txt                             # Pinned Python package dependencies
+└── README.md
+```
+
+---
+
+## Dataset Summary
+
+The deduplicated release corpus (data/processed/dedup_v2.parquet) contains **13,843 instances** across five language varieties and four communication channels:
+| Language Variety | Code | Script | Review Status | Samples | Legit (0) | Fraud (1) |
+| :--- | :--- | :--- | :--- | :---: | :---: | :---: |
+| **Mizo** | lus | Latin | Provisional | 3,308 | 2,059 | 1,249 |
+| **Nagamese** |
+ag | Latin / Romanised | Provisional | 3,237 | 2,042 | 1,195 |
+| **Nepali** |
+e | Devanagari | Author-checked | 2,669 | 1,675 | 994 |
+| **Meiteilon** | mni_rom | Latin / Romanised | Provisional | 2,429 | 1,515 | 914 |
+| **Khasi** | kha | Latin | Provisional | 2,200 | 1,379 | 821 |
+| **Total** | | | | **13,843** | **8,670** | **5,173** |
+**Channel Distribution:** WhatsApp (10,047), SMS (3,207), Call Transcript (336), Social Media Post (253).
+For complete column definitions, label semantics, template families, and potential confounders, see [data/DATASHEET.md](data/DATASHEET.md).
+---
+## Setup & Installation
+### Environment Requirements
+- Python 3.11
+- NVIDIA GPU with CUDA 12.8 support (developed and verified on an RTX 5090)
+### Quick Start
+ash
+# Clone the repository
+git clone https://github.com/real-horizon02/indic-ne-scam-detection-.git
+cd indic-ne-scam-detection-
+# Create and activate environment
+conda create -n torchgpu python=3.11 -y
+conda activate torchgpu
+# Install core dependencies
+pip install -r requirements.txt
+---
+## Reproduction Pipeline
+All experiments can be reproduced sequentially from clean data using the standalone scripts in scripts/:
+powershell
+# 1. Phase 0: Data audit & semantic similarity indexing
+python scripts/phase0_audit.py
+python scripts/phase0_labse.py
+# 2. Phase 1: Deduplication and grouped partition generation
+python scripts/phase1_split.py
+# 3. Experiment S0: Cross-template family leakage verification
+python scripts/s0_leakage.py
+# 4. Experiment S1: Main benchmark (Classical & Deep Learning baselines)
+python scripts/s1_benchmark.py --models classical
+python scripts/s1_benchmark.py --models transformers
+# 5. Experiment S2: Leave-One-Language-Out cross-lingual transfer
+python scripts/s2_lolo.py --exp s2a
+python scripts/s2_lolo.py --exp s2b
+# 6. Experiment S3: Confounder & feature shortcut ablations
+python scripts/s3_ablation.py
+# 7. Experiment S4: Hard negative / legit discrimination
+python scripts/s4_hard_legit.py
+# 8. Experiment S5: Few-shot sample efficiency & learning curves
+python scripts/s5_learning_curve.py
+# 9. Experiment S6: Pairwise language similarity analysis
+python scripts/s6_similarity.py
+# 10. Experiment S7: Error typology and qualitative misclassifications
+python scripts/s7_errors.py
+# 11. Experiment S8: Computational efficiency & inference throughput
+python scripts/s8_efficiency.py
+# 12. Generate all publication figures and summary tables
+python scripts/generate_figures.py
+python scripts/generate_paper_outputs.py
+---
+## Evaluation Integrity Protocols
+The benchmarking pipelines adhere to non-negotiable scientific integrity protocols:
+1. **Fixed Decision Threshold:** All classification metrics (Macro F1, Precision, Recall, Accuracy) are evaluated at a fixed default threshold of 0.5 without post-hoc tuning.
+2. **Strict Validation-Only Selection:** Model selection and hyperparameter tuning are conducted strictly on internal validation splits within training folds; test folds remain completely unobserved.
+3. **Leakage Gate:** Split generation enforces union-find disjoint partitioning across template families to prevent synthetic template overlap between train and test sets.
+4. **Reproducibility & Variance Reporting:** All stochastic models are evaluated across fixed pre-registered random seeds (42, 43, 44), reporting mean $\\pm$ standard deviation and non-parametric bootstrap confidence intervals (1,000 resamples).
+---
+## Licenses
+- **Code:** Licensed under the [MIT License](LICENSE).
+- **Dataset, Results, Figures & Documentation:** Licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-DATA).
+---
+## Citation
+If you use this dataset, benchmark suite, or methodology in your research, please cite our release:
+ibtex
+@misc{nefs2026scamdetection,
+author    = {Singh, Hariom and Chandel, Kshitij and Devi, Maibam Debina},
+title     = {NEFS: Code and Synthetic Dataset for Scam Detection in Low-Resource Northeast Indian Languages},
+year      = {2026},
+publisher = {GitHub},
+howpublished = {\\url{https://github.com/real-horizon02/indic-ne-scam-detection-}},
+note      = {Version 1.0.0, Department of Cyber Security and Digital Forensics, National Forensic Sciences University, Tripura Campus, India}
+}

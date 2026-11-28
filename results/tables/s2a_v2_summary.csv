@@ -1,0 +1,11 @@
+held_out,model,mean,std,count
+kha,format_xgb,0.979015364402759,,1
+kha,lr,0.9439649610501749,,1
+lus,format_xgb,0.9361683115733701,,1
+lus,lr,0.8825141117734706,,1
+mni_rom,format_xgb,0.9809692105630532,,1
+mni_rom,lr,0.967363526512712,,1
+nag,format_xgb,0.9996643081818892,,1
+nag,lr,1.0,,1
+ne,format_xgb,0.7624170310309439,,1
+ne,lr,0.7678774691440301,,1

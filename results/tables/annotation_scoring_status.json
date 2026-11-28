@@ -1,0 +1,13 @@
+{
+  "status": "awaiting_native_review",
+  "completed_languages": [],
+  "provisional_languages": [
+    "kha",
+    "lus",
+    "mni_rom",
+    "nag",
+    "ne"
+  ],
+  "refusal_reason": "Offline annotation workbooks generated and distributed; awaiting field completion by independent raters.",
+  "synthetic_imputation_permitted": false
+}

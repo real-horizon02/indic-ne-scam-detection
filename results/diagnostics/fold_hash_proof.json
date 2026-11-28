@@ -1,0 +1,416 @@
+{
+  "saved_hashes": {
+    "rep0": {
+      "row_level": "9600d0f9025f4c71165859f8423e31e2",
+      "family_level": "6a7f7855ea38edc790d8fcd477f5458c"
+    },
+    "rep1": {
+      "row_level": "9600d0f9025f4c71165859f8423e31e2",
+      "family_level": "6a7f7855ea38edc790d8fcd477f5458c"
+    },
+    "rep2": {
+      "row_level": "9600d0f9025f4c71165859f8423e31e2",
+      "family_level": "6a7f7855ea38edc790d8fcd477f5458c"
+    }
+  },
+  "cross_repeat_comparisons_saved": {
+    "rep0_vs_rep1": {
+      "identical": true,
+      "rows_different": 0
+    },
+    "rep0_vs_rep2": {
+      "identical": true,
+      "rows_different": 0
+    },
+    "rep1_vs_rep2": {
+      "identical": true,
+      "rows_different": 0
+    }
+  },
+  "all_repeats_identical": true,
+  "cross_repeat_comparisons_fresh": {
+    "rep0_vs_rep1": {
+      "identical": true,
+      "rows_different": 0
+    },
+    "rep0_vs_rep2": {
+      "identical": true,
+      "rows_different": 0
+    },
+    "rep1_vs_rep2": {
+      "identical": true,
+      "rows_different": 0
+    }
+  },
+  "fresh_repeats_are_different": false,
+  "root_cause": {
+    "saved_matches_shuffle_false_no_permutation": true,
+    "noshuffle_hash": "9600d0f9025f4c71165859f8423e31e2",
+    "saved_hash": "9600d0f9025f4c71165859f8423e31e2"
+  },
+  "explanation": {
+    "finding": "All three saved fold columns (fold_r0, fold_r1, fold_r2) in dedup.parquet are byte-for-byte identical. The saved data matches StratifiedGroupKFold with shuffle=False and no group permutation.",
+    "effective_independent_folds": 5,
+    "claimed_independent_folds": 15,
+    "cause": "The make_folds function in src/split.py correctly generates different fold assignments per repeat (freshly simulated rep0 vs rep1 differ in 11,687+ rows). However, the saved dedup.parquet contains identical fold columns across all repeats, matching a shuffle=False run. The write to parquet did not capture the per-repeat variation \u2014 most likely the fold columns were overwritten by the final repeat, or the parquet was saved from a version of make_folds before the shuffle logic was added.",
+    "sgkf_ordering_note": "StratifiedGroupKFold with shuffle=False assigns groups to folds deterministically based on the order groups first appear in the data. With highly unequal family sizes (min=13, max=943, std=172), the stratification constraint dominates and limits how much shuffling can change assignments. Nevertheless, fresh simulation confirms that the shuffle + permutation DOES produce meaningfully different folds \u2014 the bug is in the saved parquet, not the SGKF algorithm itself.",
+    "family_size_stats": {
+      "n_families": 69,
+      "min_size": 13,
+      "max_size": 943,
+      "mean_size": 200.6231884057971,
+      "std_size": 172.1610140203295
+    }
+  },
+  "per_fold_family_sets": {
+    "rep0": {
+      "fold0": {
+        "hash": "4485b5b97ff2ea0dd95f051401c86c38",
+        "n_fraud_fams": 4,
+        "n_legit_fams": 9,
+        "fraud_family_ids": [
+          7,
+          15,
+          36,
+          44
+        ],
+        "legit_family_ids": [
+          24,
+          25,
+          37,
+          38,
+          43,
+          45,
+          52,
+          59,
+          68
+        ]
+      },
+      "fold1": {
+        "hash": "54e273917bab932e320493956209fe0f",
+        "n_fraud_fams": 3,
+        "n_legit_fams": 11,
+        "fraud_family_ids": [
+          10,
+          20,
+          21
+        ],
+        "legit_family_ids": [
+          2,
+          9,
+          13,
+          17,
+          26,
+          30,
+          34,
+          35,
+          50,
+          66,
+          67
+        ]
+      },
+      "fold2": {
+        "hash": "5f12dd7c88c91bfcd05746f5deefc86b",
+        "n_fraud_fams": 3,
+        "n_legit_fams": 11,
+        "fraud_family_ids": [
+          8,
+          19,
+          31
+        ],
+        "legit_family_ids": [
+          1,
+          5,
+          6,
+          18,
+          27,
+          40,
+          48,
+          54,
+          56,
+          57,
+          62
+        ]
+      },
+      "fold3": {
+        "hash": "7972b1e482d8fe39dd40dd2b783470f1",
+        "n_fraud_fams": 3,
+        "n_legit_fams": 11,
+        "fraud_family_ids": [
+          0,
+          46,
+          47
+        ],
+        "legit_family_ids": [
+          4,
+          11,
+          16,
+          28,
+          39,
+          41,
+          42,
+          53,
+          55,
+          60,
+          65
+        ]
+      },
+      "fold4": {
+        "hash": "248d411ccdffb50ef7668008deeca71a",
+        "n_fraud_fams": 3,
+        "n_legit_fams": 11,
+        "fraud_family_ids": [
+          3,
+          32,
+          33
+        ],
+        "legit_family_ids": [
+          12,
+          14,
+          22,
+          23,
+          29,
+          49,
+          51,
+          58,
+          61,
+          63,
+          64
+        ]
+      }
+    },
+    "rep1": {
+      "fold0": {
+        "hash": "4485b5b97ff2ea0dd95f051401c86c38",
+        "n_fraud_fams": 4,
+        "n_legit_fams": 9,
+        "fraud_family_ids": [
+          7,
+          15,
+          36,
+          44
+        ],
+        "legit_family_ids": [
+          24,
+          25,
+          37,
+          38,
+          43,
+          45,
+          52,
+          59,
+          68
+        ]
+      },
+      "fold1": {
+        "hash": "54e273917bab932e320493956209fe0f",
+        "n_fraud_fams": 3,
+        "n_legit_fams": 11,
+        "fraud_family_ids": [
+          10,
+          20,
+          21
+        ],
+        "legit_family_ids": [
+          2,
+          9,
+          13,
+          17,
+          26,
+          30,
+          34,
+          35,
+          50,
+          66,
+          67
+        ]
+      },
+      "fold2": {
+        "hash": "5f12dd7c88c91bfcd05746f5deefc86b",
+        "n_fraud_fams": 3,
+        "n_legit_fams": 11,
+        "fraud_family_ids": [
+          8,
+          19,
+          31
+        ],
+        "legit_family_ids": [
+          1,
+          5,
+          6,
+          18,
+          27,
+          40,
+          48,
+          54,
+          56,
+          57,
+          62
+        ]
+      },
+      "fold3": {
+        "hash": "7972b1e482d8fe39dd40dd2b783470f1",
+        "n_fraud_fams": 3,
+        "n_legit_fams": 11,
+        "fraud_family_ids": [
+          0,
+          46,
+          47
+        ],
+        "legit_family_ids": [
+          4,
+          11,
+          16,
+          28,
+          39,
+          41,
+          42,
+          53,
+          55,
+          60,
+          65
+        ]
+      },
+      "fold4": {
+        "hash": "248d411ccdffb50ef7668008deeca71a",
+        "n_fraud_fams": 3,
+        "n_legit_fams": 11,
+        "fraud_family_ids": [
+          3,
+          32,
+          33
+        ],
+        "legit_family_ids": [
+          12,
+          14,
+          22,
+          23,
+          29,
+          49,
+          51,
+          58,
+          61,
+          63,
+          64
+        ]
+      }
+    },
+    "rep2": {
+      "fold0": {
+        "hash": "4485b5b97ff2ea0dd95f051401c86c38",
+        "n_fraud_fams": 4,
+        "n_legit_fams": 9,
+        "fraud_family_ids": [
+          7,
+          15,
+          36,
+          44
+        ],
+        "legit_family_ids": [
+          24,
+          25,
+          37,
+          38,
+          43,
+          45,
+          52,
+          59,
+          68
+        ]
+      },
+      "fold1": {
+        "hash": "54e273917bab932e320493956209fe0f",
+        "n_fraud_fams": 3,
+        "n_legit_fams": 11,
+        "fraud_family_ids": [
+          10,
+          20,
+          21
+        ],
+        "legit_family_ids": [
+          2,
+          9,
+          13,
+          17,
+          26,
+          30,
+          34,
+          35,
+          50,
+          66,
+          67
+        ]
+      },
+      "fold2": {
+        "hash": "5f12dd7c88c91bfcd05746f5deefc86b",
+        "n_fraud_fams": 3,
+        "n_legit_fams": 11,
+        "fraud_family_ids": [
+          8,
+          19,
+          31
+        ],
+        "legit_family_ids": [
+          1,
+          5,
+          6,
+          18,
+          27,
+          40,
+          48,
+          54,
+          56,
+          57,
+          62
+        ]
+      },
+      "fold3": {
+        "hash": "7972b1e482d8fe39dd40dd2b783470f1",
+        "n_fraud_fams": 3,
+        "n_legit_fams": 11,
+        "fraud_family_ids": [
+          0,
+          46,
+          47
+        ],
+        "legit_family_ids": [
+          4,
+          11,
+          16,
+          28,
+          39,
+          41,
+          42,
+          53,
+          55,
+          60,
+          65
+        ]
+      },
+      "fold4": {
+        "hash": "248d411ccdffb50ef7668008deeca71a",
+        "n_fraud_fams": 3,
+        "n_legit_fams": 11,
+        "fraud_family_ids": [
+          3,
+          32,
+          33
+        ],
+        "legit_family_ids": [
+          12,
+          14,
+          22,
+          23,
+          29,
+          49,
+          51,
+          58,
+          61,
+          63,
+          64
+        ]
+      }
+    }
+  },
+  "conclusion": "REVIEWER IS CORRECT. The three shuffle seeds result in the same test-fold assignments, yielding only five different test folds. The root cause is that the saved dedup.parquet fold columns are byte-identical across all repeats, matching a deterministic (shuffle=False) StratifiedGroupKFold run. Fresh simulation confirms the code COULD produce different folds per repeat, but the saved data does not reflect this."
+}

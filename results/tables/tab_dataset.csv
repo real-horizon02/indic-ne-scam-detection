@@ -1,0 +1,11 @@
+Language,Label,Review Status,Raw Rows,Dedup Rows,Duplicate Pct (%)
+kha,fraud,Provisional,2430,1011,58.4%
+kha,legit,Provisional,1756,1189,32.3%
+lus,fraud,Provisional,2514,1150,54.3%
+lus,legit,Provisional,2502,2158,13.7%
+mni_rom,fraud,Provisional,2244,970,56.8%
+mni_rom,legit,Provisional,1951,1459,25.2%
+nag,fraud,Provisional,2514,1161,53.8%
+nag,legit,Provisional,2664,2076,22.1%
+ne,fraud,Author checked,2514,881,65.0%
+ne,legit,Author checked,2049,1788,12.7%

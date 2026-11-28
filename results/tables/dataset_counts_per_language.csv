@@ -1,0 +1,7 @@
+language_code,language_name,total_messages,fraud_messages,legit_messages,fraud_share_pct,total_templates,fraud_templates,legit_templates,total_categories,fraud_categories,legit_categories,exact_dups,exact_dup_pct,norm_dups,norm_dup_pct,review_status,native_review
+kha,Khasi,4186,2430,1756,58.05,17,9,8,12,9,3,0,0.0,1525,36.43,needs_native_review,pending
+lus,Mizo (Lushai),5016,2514,2502,50.12,23,10,13,11,9,2,0,0.0,1188,23.68,needs_native_review,pending
+mni_rom,Meiteilon / Manipuri (Romanised),4195,2244,1951,53.49,17,9,8,12,9,3,0,0.0,1379,32.87,needs_native_review,pending
+nag,Nagamese (Creole),5178,2514,2664,48.55,23,10,13,13,10,3,0,0.0,1458,28.16,needs_native_review,pending
+ne,Nepali (Sikkim),4563,2514,2049,55.1,24,10,14,13,10,3,0,0.0,1701,37.28,author_checked,author_checked
+ALL,Total / Overall,23138,12216,10922,52.8,104,48,56,20,16,4,0,0.0,7251,31.34,"mixed (ne author-checked, others pending)","1/5 completed, 4/5 provisional"

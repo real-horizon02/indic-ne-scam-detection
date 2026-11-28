@@ -1,0 +1,12 @@
+feature,value,n_total,n_false_positives,false_positive_rate
+Length Tier,Long (>120),186,1,0.0054
+Length Tier,Medium (51-120),359,0,0.0
+Length Tier,Short (<=50),770,3,0.0039
+Contains <URL> Placeholder,False,1315,4,0.003
+Contains <PHONE> Placeholder,False,1314,3,0.0023
+Contains <PHONE> Placeholder,True,1,1,1.0
+Contains <AMOUNT> Placeholder,False,1310,3,0.0023
+Contains <AMOUNT> Placeholder,True,5,1,0.2
+Mentions OTP/PIN,False,1315,4,0.003
+Mentions Banking Entity,False,1297,3,0.0023
+Mentions Banking Entity,True,18,1,0.0556

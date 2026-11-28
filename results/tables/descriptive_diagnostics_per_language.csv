@@ -1,0 +1,6 @@
+language_code,language_name,total_messages,total_tokens,vocab_size,latin_script_pct,devanagari_script_pct,digit_share_pct,punct_share_pct,english_token_pct,ttr,root_ttr,hapax_vocab_pct,exact_dup_pct,norm_template_dup_pct,validation_disclaimer
+kha,Khasi,4186,68700,2936,83.6,0.0,8.2,8.1,9.9,0.0427,11.2,63.1,0.0,36.43,Descriptive surface statistic only; does not substitute for native review.
+lus,Mizo,5016,80792,2925,85.7,0.0,6.1,8.1,18.7,0.0362,10.29,57.7,0.0,23.68,Descriptive surface statistic only; does not substitute for native review.
+mni_rom,Meiteilon (Romanised),4195,53938,3096,84.5,0.0,7.3,8.2,13.8,0.0574,13.33,60.6,0.0,32.87,Descriptive surface statistic only; does not substitute for native review.
+nag,Nagamese,5178,72936,3191,84.7,0.0,7.1,8.1,13.0,0.0438,11.82,63.1,0.0,28.16,Descriptive surface statistic only; does not substitute for native review.
+ne,Nepali,4563,114386,3231,16.7,68.3,7.6,7.3,1.5,0.0282,9.55,69.7,0.0,37.28,Descriptive surface statistic only; does not substitute for native review.

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or dataset in your research, please cite it as below."
+title: "NEFS: Scam Detection Benchmark for Low-Resource Northeast Indian Languages"
+version: 1.0.0
+date-released: 2026-11-28
+url: "https://github.com/real-horizon02/indic-ne-scam-detection-"
+authors:
+  - family-names: Singh
+    given-names: Hariom
+    affiliation: "Department of Cyber Security and Digital Forensics, National Forensic Sciences University, Tripura Campus, India"
+  - family-names: Chandel
+    given-names: Kshitij
+    affiliation: "Department of Cyber Security and Digital Forensics, National Forensic Sciences University, Tripura Campus, India"
+  - family-names: Devi
+    given-names: Maibam Debina
+    affiliation: "Department of Cyber Security and Digital Forensics, National Forensic Sciences University, Tripura Campus, India"
+license: MIT
+

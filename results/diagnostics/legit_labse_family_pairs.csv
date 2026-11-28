@@ -1,0 +1,2 @@
+tmpl_i,lang_i,label_i,cat_i,tmpl_j,lang_j,label_j,cat_j,mean_cosine,same_category
+L211_kha_personal_chat,kha,legit,personal_chat,L213_mni_rom_personal_chat,mni_rom,legit,personal_chat,0.8169258832931519,True

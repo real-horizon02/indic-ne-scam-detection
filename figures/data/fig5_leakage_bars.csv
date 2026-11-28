@@ -1,0 +1,4 @@
+condition,macro_f1,std,n_test,status
+Random split (with duplicates),1.0,0.0,6942,leakage: inflated
+Random split (deduplicated),1.0,0.0,4153,leakage: inflated
+Family-grouped CV (unseen scam types),0.8127042607573032,0.1382435741053425,2768,reported result

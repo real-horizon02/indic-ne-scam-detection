@@ -1,0 +1,42 @@
+# Actual versions in C:\Users\MY\miniconda3\envs\torchgpu (Python 3.11)
+# Run with: conda activate torchgpu
+
+# Core
+pandas==3.0.3
+numpy==2.4.4
+scipy==1.17.1
+scikit-learn==1.8.0
+
+# NLP / classical
+xgboost==3.2.0
+tabulate==0.10.0
+
+# Sentence embeddings (LaBSE)
+sentence-transformers==6.1.0
+
+# Deep learning (CUDA 12.8, RTX 5090)
+torch==2.12.0.dev20260408+cu128     # pre-installed in torchgpu env
+torchvision==0.27.0.dev20260407+cu128
+
+# Transformers stack
+transformers==5.17.0
+datasets==5.1.0
+accelerate==1.15.0
+tokenizers==0.23.2
+
+# Plotting / analysis
+matplotlib==3.10.9
+seaborn==0.13.2
+umap-learn==0.5.12
+
+# Notebooks
+jupyter==1.1.1
+ipykernel==7.2.0
+ipywidgets==8.1.8
+
+# Utilities
+tqdm==4.67.3
+pyarrow==25.0.1
+
+# Note: package versions reflect what is installed in the torchgpu conda env.
+# Install missing extras: pip install tabulate umap-learn

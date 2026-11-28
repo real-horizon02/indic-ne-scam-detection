@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+models/*/
+*.npy
+*.bin
+data/external/

@@ -1,0 +1,1797 @@
+{
+  "n_repeats": 10,
+  "n_folds": 5,
+  "n_unique_test_sets": 50,
+  "all_pairwise_unique": true,
+  "base_seed": 1000,
+  "constraints": {
+    "min_fraud_fams_test": 2,
+    "min_legit_fams_test": 2,
+    "min_fraud_fams_val": 2,
+    "min_legit_fams_val": 2,
+    "no_test_val_overlap": true,
+    "no_test_train_canon_overlap": true
+  },
+  "assignments": {
+    "rep0": {
+      "fold0": {
+        "test_fraud_fams": [
+          3,
+          8,
+          15,
+          48
+        ],
+        "test_legit_fams": [
+          4,
+          9,
+          11,
+          16,
+          25,
+          28,
+          38,
+          54,
+          56,
+          66
+        ],
+        "val_fraud_fams": [
+          10,
+          33
+        ],
+        "val_legit_fams": [
+          23,
+          30,
+          40,
+          46,
+          53,
+          58
+        ],
+        "test_fam_hash": "93dda0659b4341c6c721ea7e1840c9d1",
+        "n_test_rows": 2870,
+        "n_val_rows": 2253
+      },
+      "fold1": {
+        "test_fraud_fams": [
+          7,
+          10,
+          33
+        ],
+        "test_legit_fams": [
+          2,
+          5,
+          6,
+          13,
+          17,
+          22,
+          24,
+          57,
+          60,
+          67,
+          69
+        ],
+        "val_fraud_fams": [
+          31,
+          47
+        ],
+        "val_legit_fams": [
+          14,
+          18,
+          27,
+          30,
+          49,
+          66
+        ],
+        "test_fam_hash": "dbcfdbff44824cc06d724633d2e2f82d",
+        "n_test_rows": 3449,
+        "n_val_rows": 1903
+      },
+      "fold2": {
+        "test_fraud_fams": [
+          0,
+          32,
+          45
+        ],
+        "test_legit_fams": [
+          1,
+          14,
+          23,
+          29,
+          34,
+          39,
+          52,
+          55,
+          59,
+          61,
+          65,
+          70
+        ],
+        "val_fraud_fams": [
+          31,
+          33
+        ],
+        "val_legit_fams": [
+          9,
+          12,
+          26,
+          41,
+          63,
+          68
+        ],
+        "test_fam_hash": "7d8f79e31c0b199ba4ebd67dd7153111",
+        "n_test_rows": 2668,
+        "n_val_rows": 2066
+      },
+      "fold3": {
+        "test_fraud_fams": [
+          21,
+          31,
+          47
+        ],
+        "test_legit_fams": [
+          18,
+          30,
+          35,
+          36,
+          41,
+          43,
+          44,
+          50,
+          51,
+          64,
+          68
+        ],
+        "val_fraud_fams": [
+          8,
+          33
+        ],
+        "val_legit_fams": [
+          9,
+          17,
+          23,
+          39,
+          59,
+          70
+        ],
+        "test_fam_hash": "5afdb162aab886cedcd5bdcb5eddfc58",
+        "n_test_rows": 2861,
+        "n_val_rows": 1498
+      },
+      "fold4": {
+        "test_fraud_fams": [
+          19,
+          20,
+          37
+        ],
+        "test_legit_fams": [
+          12,
+          26,
+          27,
+          40,
+          42,
+          46,
+          49,
+          53,
+          58,
+          62,
+          63
+        ],
+        "val_fraud_fams": [
+          3,
+          7
+        ],
+        "val_legit_fams": [
+          5,
+          9,
+          24,
+          29,
+          56,
+          60
+        ],
+        "test_fam_hash": "03e88e037285094bc653de133444ab6a",
+        "n_test_rows": 1995,
+        "n_val_rows": 1822
+      }
+    },
+    "rep1": {
+      "fold0": {
+        "test_fraud_fams": [
+          3,
+          19,
+          37,
+          45
+        ],
+        "test_legit_fams": [
+          2,
+          4,
+          11,
+          16,
+          25,
+          38,
+          54,
+          56,
+          64,
+          67
+        ],
+        "val_fraud_fams": [
+          32,
+          33
+        ],
+        "val_legit_fams": [
+          9,
+          23,
+          39,
+          43,
+          61,
+          68
+        ],
+        "test_fam_hash": "8a492a2ee8b6abb9c15bab5f4d3954a3",
+        "n_test_rows": 2362,
+        "n_val_rows": 1694
+      },
+      "fold1": {
+        "test_fraud_fams": [
+          21,
+          32,
+          47
+        ],
+        "test_legit_fams": [
+          1,
+          5,
+          6,
+          17,
+          22,
+          24,
+          28,
+          57,
+          60,
+          66,
+          69
+        ],
+        "val_fraud_fams": [
+          3,
+          20
+        ],
+        "val_legit_fams": [
+          27,
+          55,
+          61,
+          65,
+          67,
+          68
+        ],
+        "test_fam_hash": "c0ccc585cc703440347026b07c18cccd",
+        "n_test_rows": 2437,
+        "n_val_rows": 1088
+      },
+      "fold2": {
+        "test_fraud_fams": [
+          0,
+          8,
+          10
+        ],
+        "test_legit_fams": [
+          13,
+          14,
+          23,
+          29,
+          34,
+          39,
+          52,
+          55,
+          59,
+          61,
+          65,
+          70
+        ],
+        "val_fraud_fams": [
+          3,
+          20
+        ],
+        "val_legit_fams": [
+          2,
+          28,
+          40,
+          41,
+          60,
+          62
+        ],
+        "test_fam_hash": "bdffa1b9399400a70a186a3de8a4587f",
+        "n_test_rows": 3442,
+        "n_val_rows": 1250
+      },
+      "fold3": {
+        "test_fraud_fams": [
+          7,
+          33,
+          48
+        ],
+        "test_legit_fams": [
+          9,
+          18,
+          35,
+          36,
+          41,
+          43,
+          44,
+          50,
+          51,
+          62,
+          68
+        ],
+        "val_fraud_fams": [
+          10,
+          32
+        ],
+        "val_legit_fams": [
+          14,
+          27,
+          66,
+          67,
+          69,
+          70
+        ],
+        "test_fam_hash": "55d5ff44f25914b67bf9cee97db7a2d5",
+        "n_test_rows": 2715,
+        "n_val_rows": 1774
+      },
+      "fold4": {
+        "test_fraud_fams": [
+          15,
+          20,
+          31
+        ],
+        "test_legit_fams": [
+          12,
+          26,
+          27,
+          30,
+          40,
+          42,
+          46,
+          49,
+          53,
+          58,
+          63
+        ],
+        "val_fraud_fams": [
+          3,
+          45
+        ],
+        "val_legit_fams": [
+          25,
+          35,
+          41,
+          44,
+          50,
+          60
+        ],
+        "test_fam_hash": "4024540cc778b06e76b75b140f9df9cb",
+        "n_test_rows": 2887,
+        "n_val_rows": 1578
+      }
+    },
+    "rep2": {
+      "fold0": {
+        "test_fraud_fams": [
+          10,
+          20,
+          31,
+          48
+        ],
+        "test_legit_fams": [
+          2,
+          4,
+          11,
+          16,
+          25,
+          28,
+          38,
+          54,
+          56,
+          64
+        ],
+        "val_fraud_fams": [
+          21,
+          33
+        ],
+        "val_legit_fams": [
+          29,
+          61,
+          63,
+          68,
+          69,
+          70
+        ],
+        "test_fam_hash": "6fcb669e8da0d330e60a54d4a3f6f8aa",
+        "n_test_rows": 3432,
+        "n_val_rows": 1284
+      },
+      "fold1": {
+        "test_fraud_fams": [
+          7,
+          8,
+          37
+        ],
+        "test_legit_fams": [
+          1,
+          5,
+          6,
+          17,
+          22,
+          24,
+          57,
+          60,
+          66,
+          67,
+          69
+        ],
+        "val_fraud_fams": [
+          33,
+          47
+        ],
+        "val_legit_fams": [
+          11,
+          23,
+          34,
+          35,
+          39,
+          40
+        ],
+        "test_fam_hash": "d815c34bab672e0fdfe45321926eadec",
+        "n_test_rows": 2581,
+        "n_val_rows": 1572
+      },
+      "fold2": {
+        "test_fraud_fams": [
+          19,
+          21,
+          45
+        ],
+        "test_legit_fams": [
+          13,
+          14,
+          23,
+          29,
+          34,
+          39,
+          52,
+          55,
+          59,
+          61,
+          65,
+          70
+        ],
+        "val_fraud_fams": [
+          3,
+          33
+        ],
+        "val_legit_fams": [
+          11,
+          27,
+          36,
+          38,
+          44,
+          68
+        ],
+        "test_fam_hash": "8197b557be76f68da27329a20e9f8eca",
+        "n_test_rows": 1991,
+        "n_val_rows": 1488
+      },
+      "fold3": {
+        "test_fraud_fams": [
+          15,
+          32,
+          33
+        ],
+        "test_legit_fams": [
+          9,
+          18,
+          35,
+          36,
+          41,
+          43,
+          44,
+          50,
+          51,
+          62,
+          68
+        ],
+        "val_fraud_fams": [
+          8,
+          20
+        ],
+        "val_legit_fams": [
+          2,
+          13,
+          14,
+          23,
+          30,
+          69
+        ],
+        "test_fam_hash": "4c3280a5747c3b9fda36a84c3151c5b2",
+        "n_test_rows": 2824,
+        "n_val_rows": 1325
+      },
+      "fold4": {
+        "test_fraud_fams": [
+          0,
+          3,
+          47
+        ],
+        "test_legit_fams": [
+          12,
+          26,
+          27,
+          30,
+          40,
+          42,
+          46,
+          49,
+          53,
+          58,
+          63
+        ],
+        "val_fraud_fams": [
+          19,
+          45
+        ],
+        "val_legit_fams": [
+          38,
+          44,
+          55,
+          59,
+          65,
+          67
+        ],
+        "test_fam_hash": "a1be7004b7de9bd17e3205d66443f012",
+        "n_test_rows": 3015,
+        "n_val_rows": 584
+      }
+    },
+    "rep3": {
+      "fold0": {
+        "test_fraud_fams": [
+          20,
+          21,
+          33,
+          45
+        ],
+        "test_legit_fams": [
+          4,
+          11,
+          16,
+          25,
+          28,
+          38,
+          54,
+          56,
+          64,
+          66
+        ],
+        "val_fraud_fams": [
+          47,
+          48
+        ],
+        "val_legit_fams": [
+          14,
+          23,
+          27,
+          35,
+          40,
+          44
+        ],
+        "test_fam_hash": "8fc2137e81c2c1833ba4e17b41751d59",
+        "n_test_rows": 2472,
+        "n_val_rows": 1271
+      },
+      "fold1": {
+        "test_fraud_fams": [
+          7,
+          8,
+          37
+        ],
+        "test_legit_fams": [
+          1,
+          2,
+          5,
+          6,
+          17,
+          22,
+          24,
+          57,
+          60,
+          67,
+          69
+        ],
+        "val_fraud_fams": [
+          19,
+          32
+        ],
+        "val_legit_fams": [
+          4,
+          13,
+          28,
+          51,
+          55,
+          65
+        ],
+        "test_fam_hash": "63af1a57b74f0b983b3110ffbc3a93f8",
+        "n_test_rows": 2581,
+        "n_val_rows": 1190
+      },
+      "fold2": {
+        "test_fraud_fams": [
+          0,
+          31,
+          47
+        ],
+        "test_legit_fams": [
+          13,
+          14,
+          23,
+          29,
+          34,
+          39,
+          52,
+          55,
+          59,
+          61,
+          65,
+          70
+        ],
+        "val_fraud_fams": [
+          7,
+          19
+        ],
+        "val_legit_fams": [
+          9,
+          27,
+          28,
+          49,
+          53,
+          67
+        ],
+        "test_fam_hash": "f1a535072f5b276028517eff9679b3ac",
+        "n_test_rows": 3331,
+        "n_val_rows": 1328
+      },
+      "fold3": {
+        "test_fraud_fams": [
+          10,
+          15,
+          32
+        ],
+        "test_legit_fams": [
+          9,
+          18,
+          30,
+          35,
+          36,
+          43,
+          44,
+          46,
+          50,
+          51,
+          68
+        ],
+        "val_fraud_fams": [
+          8,
+          33
+        ],
+        "val_legit_fams": [
+          27,
+          28,
+          38,
+          42,
+          59,
+          64
+        ],
+        "test_fam_hash": "e1f66b555bdd431d14014d86ede339b9",
+        "n_test_rows": 3213,
+        "n_val_rows": 1471
+      },
+      "fold4": {
+        "test_fraud_fams": [
+          3,
+          19,
+          48
+        ],
+        "test_legit_fams": [
+          12,
+          26,
+          27,
+          40,
+          41,
+          42,
+          49,
+          53,
+          58,
+          62,
+          63
+        ],
+        "val_fraud_fams": [
+          20,
+          21
+        ],
+        "val_legit_fams": [
+          6,
+          16,
+          46,
+          57,
+          64,
+          68
+        ],
+        "test_fam_hash": "276f01ce0f0ca2d013d746c1588f6660",
+        "n_test_rows": 2246,
+        "n_val_rows": 1130
+      }
+    },
+    "rep4": {
+      "fold0": {
+        "test_fraud_fams": [
+          0,
+          7,
+          10,
+          31
+        ],
+        "test_legit_fams": [
+          2,
+          9,
+          11,
+          13,
+          16,
+          25,
+          28,
+          38,
+          54,
+          56
+        ],
+        "val_fraud_fams": [
+          20,
+          37
+        ],
+        "val_legit_fams": [
+          18,
+          26,
+          36,
+          39,
+          49,
+          61
+        ],
+        "test_fam_hash": "b2494b0fa6b1ef2e88c0484124ba99c0",
+        "n_test_rows": 4266,
+        "n_val_rows": 1436
+      },
+      "fold1": {
+        "test_fraud_fams": [
+          20,
+          21,
+          47
+        ],
+        "test_legit_fams": [
+          1,
+          5,
+          6,
+          17,
+          22,
+          24,
+          52,
+          60,
+          66,
+          67,
+          69
+        ],
+        "val_fraud_fams": [
+          3,
+          45
+        ],
+        "val_legit_fams": [
+          28,
+          34,
+          39,
+          44,
+          49,
+          59
+        ],
+        "test_fam_hash": "b83a269d896b23c04d4f0a34d0652370",
+        "n_test_rows": 2259,
+        "n_val_rows": 1152
+      },
+      "fold2": {
+        "test_fraud_fams": [
+          8,
+          37,
+          45
+        ],
+        "test_legit_fams": [
+          4,
+          14,
+          23,
+          34,
+          39,
+          55,
+          57,
+          58,
+          59,
+          61,
+          65,
+          70
+        ],
+        "val_fraud_fams": [
+          3,
+          7
+        ],
+        "val_legit_fams": [
+          30,
+          35,
+          40,
+          44,
+          51,
+          67
+        ],
+        "test_fam_hash": "1d3d3ad8b1ed5b3b4d83df995eef37ed",
+        "n_test_rows": 2248,
+        "n_val_rows": 1650
+      },
+      "fold3": {
+        "test_fraud_fams": [
+          15,
+          32,
+          48
+        ],
+        "test_legit_fams": [
+          18,
+          30,
+          35,
+          36,
+          43,
+          44,
+          46,
+          50,
+          51,
+          64,
+          68
+        ],
+        "val_fraud_fams": [
+          31,
+          33
+        ],
+        "val_legit_fams": [
+          6,
+          9,
+          14,
+          24,
+          34,
+          57
+        ],
+        "test_fam_hash": "74e76be7409c486cb1b3e2c1644cc30b",
+        "n_test_rows": 2481,
+        "n_val_rows": 2297
+      },
+      "fold4": {
+        "test_fraud_fams": [
+          3,
+          19,
+          33
+        ],
+        "test_legit_fams": [
+          12,
+          26,
+          27,
+          29,
+          40,
+          41,
+          42,
+          49,
+          53,
+          62,
+          63
+        ],
+        "val_fraud_fams": [
+          21,
+          47
+        ],
+        "val_legit_fams": [
+          16,
+          23,
+          24,
+          38,
+          44,
+          54
+        ],
+        "test_fam_hash": "402ddf2796b69f6294e0f74eb1634636",
+        "n_test_rows": 2589,
+        "n_val_rows": 1152
+      }
+    },
+    "rep5": {
+      "fold0": {
+        "test_fraud_fams": [
+          0,
+          8,
+          21,
+          32
+        ],
+        "test_legit_fams": [
+          2,
+          11,
+          13,
+          16,
+          25,
+          28,
+          38,
+          54,
+          56,
+          64
+        ],
+        "val_fraud_fams": [
+          3,
+          48
+        ],
+        "val_legit_fams": [
+          1,
+          4,
+          27,
+          53,
+          61,
+          63
+        ],
+        "test_fam_hash": "6c00c6dc820ab0682868aff0dd20e946",
+        "n_test_rows": 2976,
+        "n_val_rows": 1430
+      },
+      "fold1": {
+        "test_fraud_fams": [
+          3,
+          20,
+          33
+        ],
+        "test_legit_fams": [
+          4,
+          5,
+          6,
+          17,
+          22,
+          24,
+          52,
+          60,
+          66,
+          67,
+          69
+        ],
+        "val_fraud_fams": [
+          7,
+          8
+        ],
+        "val_legit_fams": [
+          13,
+          26,
+          38,
+          44,
+          46,
+          50
+        ],
+        "test_fam_hash": "323a152f362473fd4844c98b2ad7fe69",
+        "n_test_rows": 2608,
+        "n_val_rows": 1596
+      },
+      "fold2": {
+        "test_fraud_fams": [
+          7,
+          15,
+          31
+        ],
+        "test_legit_fams": [
+          1,
+          14,
+          23,
+          29,
+          34,
+          39,
+          55,
+          57,
+          59,
+          61,
+          65,
+          70
+        ],
+        "val_fraud_fams": [
+          20,
+          32
+        ],
+        "val_legit_fams": [
+          9,
+          41,
+          42,
+          63,
+          67,
+          68
+        ],
+        "test_fam_hash": "0ac076965231cbb29e8cb22dd2adc315",
+        "n_test_rows": 3229,
+        "n_val_rows": 1319
+      },
+      "fold3": {
+        "test_fraud_fams": [
+          37,
+          45,
+          47
+        ],
+        "test_legit_fams": [
+          9,
+          18,
+          30,
+          35,
+          36,
+          43,
+          44,
+          46,
+          50,
+          51,
+          68
+        ],
+        "val_fraud_fams": [
+          3,
+          48
+        ],
+        "val_legit_fams": [
+          12,
+          25,
+          28,
+          29,
+          49,
+          65
+        ],
+        "test_fam_hash": "7a72847711533e11f47544211cbbd1f5",
+        "n_test_rows": 2297,
+        "n_val_rows": 1709
+      },
+      "fold4": {
+        "test_fraud_fams": [
+          10,
+          19,
+          48
+        ],
+        "test_legit_fams": [
+          12,
+          26,
+          27,
+          40,
+          41,
+          42,
+          49,
+          53,
+          58,
+          62,
+          63
+        ],
+        "val_fraud_fams": [
+          8,
+          21
+        ],
+        "val_legit_fams": [
+          6,
+          13,
+          16,
+          34,
+          39,
+          44
+        ],
+        "test_fam_hash": "5477b96d0d2c0ff8fbc0dcf234b55d3d",
+        "n_test_rows": 2733,
+        "n_val_rows": 1298
+      }
+    },
+    "rep6": {
+      "fold0": {
+        "test_fraud_fams": [
+          7,
+          37,
+          47,
+          48
+        ],
+        "test_legit_fams": [
+          1,
+          11,
+          16,
+          25,
+          28,
+          38,
+          54,
+          56,
+          64,
+          66
+        ],
+        "val_fraud_fams": [
+          3,
+          10
+        ],
+        "val_legit_fams": [
+          23,
+          27,
+          30,
+          36,
+          42,
+          55
+        ],
+        "test_fam_hash": "b484761c8df0039162b2ee19403da0a3",
+        "n_test_rows": 2736,
+        "n_val_rows": 2170
+      },
+      "fold1": {
+        "test_fraud_fams": [
+          10,
+          21,
+          31
+        ],
+        "test_legit_fams": [
+          2,
+          5,
+          6,
+          13,
+          17,
+          22,
+          24,
+          57,
+          60,
+          67,
+          69
+        ],
+        "val_fraud_fams": [
+          19,
+          32
+        ],
+        "val_legit_fams": [
+          11,
+          27,
+          40,
+          44,
+          46,
+          54
+        ],
+        "test_fam_hash": "d5b22b1e61466d79d50377569ff16cfb",
+        "n_test_rows": 3365,
+        "n_val_rows": 957
+      },
+      "fold2": {
+        "test_fraud_fams": [
+          15,
+          20,
+          32
+        ],
+        "test_legit_fams": [
+          4,
+          14,
+          23,
+          34,
+          39,
+          52,
+          55,
+          58,
+          59,
+          61,
+          65,
+          70
+        ],
+        "val_fraud_fams": [
+          0,
+          48
+        ],
+        "val_legit_fams": [
+          1,
+          5,
+          12,
+          13,
+          26,
+          38
+        ],
+        "test_fam_hash": "4b7b3887640dae0d923c3d47e308030e",
+        "n_test_rows": 2449,
+        "n_val_rows": 1778
+      },
+      "fold3": {
+        "test_fraud_fams": [
+          8,
+          19,
+          45
+        ],
+        "test_legit_fams": [
+          9,
+          18,
+          30,
+          35,
+          36,
+          41,
+          43,
+          44,
+          50,
+          51,
+          68
+        ],
+        "val_fraud_fams": [
+          7,
+          20
+        ],
+        "val_legit_fams": [
+          6,
+          28,
+          39,
+          49,
+          54,
+          66
+        ],
+        "test_fam_hash": "af603b3a9e50948f61f57690a13a2fe6",
+        "n_test_rows": 2165,
+        "n_val_rows": 1300
+      },
+      "fold4": {
+        "test_fraud_fams": [
+          0,
+          3,
+          33
+        ],
+        "test_legit_fams": [
+          12,
+          26,
+          27,
+          29,
+          40,
+          42,
+          46,
+          49,
+          53,
+          62,
+          63
+        ],
+        "val_fraud_fams": [
+          21,
+          47
+        ],
+        "val_legit_fams": [
+          24,
+          35,
+          51,
+          56,
+          68,
+          69
+        ],
+        "test_fam_hash": "4a3e1116c31b5055606191a42b8da6df",
+        "n_test_rows": 3128,
+        "n_val_rows": 1083
+      }
+    },
+    "rep7": {
+      "fold0": {
+        "test_fraud_fams": [
+          19,
+          21,
+          32,
+          37
+        ],
+        "test_legit_fams": [
+          2,
+          9,
+          11,
+          13,
+          16,
+          25,
+          38,
+          54,
+          56,
+          67
+        ],
+        "val_fraud_fams": [
+          31,
+          48
+        ],
+        "val_legit_fams": [
+          39,
+          41,
+          44,
+          49,
+          59,
+          65
+        ],
+        "test_fam_hash": "5441213dd9e252e825169a6c626e57a2",
+        "n_test_rows": 2280,
+        "n_val_rows": 1395
+      },
+      "fold1": {
+        "test_fraud_fams": [
+          10,
+          15,
+          47
+        ],
+        "test_legit_fams": [
+          4,
+          5,
+          6,
+          17,
+          22,
+          24,
+          28,
+          52,
+          60,
+          66,
+          69
+        ],
+        "val_fraud_fams": [
+          3,
+          7
+        ],
+        "val_legit_fams": [
+          11,
+          14,
+          50,
+          54,
+          56,
+          67
+        ],
+        "test_fam_hash": "0dbb655fb67f8d91819231b344b84928",
+        "n_test_rows": 3298,
+        "n_val_rows": 1778
+      },
+      "fold2": {
+        "test_fraud_fams": [
+          0,
+          8,
+          45
+        ],
+        "test_legit_fams": [
+          1,
+          14,
+          23,
+          34,
+          39,
+          55,
+          57,
+          58,
+          59,
+          61,
+          65,
+          70
+        ],
+        "val_fraud_fams": [
+          19,
+          20
+        ],
+        "val_legit_fams": [
+          11,
+          28,
+          44,
+          46,
+          51,
+          56
+        ],
+        "test_fam_hash": "79c64a15cb1cc31f8c4623dfb95fb2d3",
+        "n_test_rows": 2703,
+        "n_val_rows": 898
+      },
+      "fold3": {
+        "test_fraud_fams": [
+          3,
+          20,
+          48
+        ],
+        "test_legit_fams": [
+          18,
+          30,
+          35,
+          36,
+          43,
+          44,
+          46,
+          50,
+          51,
+          64,
+          68
+        ],
+        "val_fraud_fams": [
+          0,
+          10
+        ],
+        "val_legit_fams": [
+          1,
+          4,
+          9,
+          28,
+          56,
+          61
+        ],
+        "test_fam_hash": "3b6b77481627186575608a622719dbdd",
+        "n_test_rows": 2263,
+        "n_val_rows": 2447
+      },
+      "fold4": {
+        "test_fraud_fams": [
+          7,
+          31,
+          33
+        ],
+        "test_legit_fams": [
+          12,
+          26,
+          27,
+          29,
+          40,
+          41,
+          42,
+          49,
+          53,
+          62,
+          63
+        ],
+        "val_fraud_fams": [
+          10,
+          20
+        ],
+        "val_legit_fams": [
+          4,
+          25,
+          56,
+          58,
+          61,
+          69
+        ],
+        "test_fam_hash": "76c0825661ea8103552bda6699497def",
+        "n_test_rows": 3299,
+        "n_val_rows": 2226
+      }
+    },
+    "rep8": {
+      "fold0": {
+        "test_fraud_fams": [
+          10,
+          15,
+          21,
+          32
+        ],
+        "test_legit_fams": [
+          4,
+          9,
+          11,
+          16,
+          25,
+          28,
+          38,
+          54,
+          56,
+          66
+        ],
+        "val_fraud_fams": [
+          20,
+          47
+        ],
+        "val_legit_fams": [
+          14,
+          27,
+          29,
+          59,
+          68,
+          70
+        ],
+        "test_fam_hash": "f3663a98fd385d2d10ab8ec7ca07652d",
+        "n_test_rows": 3331,
+        "n_val_rows": 1160
+      },
+      "fold1": {
+        "test_fraud_fams": [
+          33,
+          37,
+          47
+        ],
+        "test_legit_fams": [
+          1,
+          2,
+          5,
+          6,
+          17,
+          22,
+          24,
+          52,
+          60,
+          67,
+          69
+        ],
+        "val_fraud_fams": [
+          20,
+          45
+        ],
+        "val_legit_fams": [
+          16,
+          35,
+          49,
+          51,
+          56,
+          57
+        ],
+        "test_fam_hash": "661bb6c888d607b58265afe378b9608f",
+        "n_test_rows": 2649,
+        "n_val_rows": 962
+      },
+      "fold2": {
+        "test_fraud_fams": [
+          7,
+          8,
+          45
+        ],
+        "test_legit_fams": [
+          13,
+          14,
+          23,
+          29,
+          34,
+          39,
+          55,
+          57,
+          59,
+          61,
+          65,
+          70
+        ],
+        "val_fraud_fams": [
+          0,
+          48
+        ],
+        "val_legit_fams": [
+          6,
+          26,
+          27,
+          35,
+          66,
+          69
+        ],
+        "test_fam_hash": "15849639f81e562a3133bdbc3904f437",
+        "n_test_rows": 2546,
+        "n_val_rows": 1364
+      },
+      "fold3": {
+        "test_fraud_fams": [
+          3,
+          19,
+          48
+        ],
+        "test_legit_fams": [
+          18,
+          35,
+          36,
+          43,
+          44,
+          46,
+          50,
+          51,
+          62,
+          64,
+          68
+        ],
+        "val_fraud_fams": [
+          0,
+          31
+        ],
+        "val_legit_fams": [
+          27,
+          41,
+          56,
+          57,
+          59,
+          70
+        ],
+        "test_fam_hash": "7dcb477e08e1c3858dc5ea24e2a62218",
+        "n_test_rows": 2235,
+        "n_val_rows": 1800
+      },
+      "fold4": {
+        "test_fraud_fams": [
+          0,
+          20,
+          31
+        ],
+        "test_legit_fams": [
+          12,
+          26,
+          27,
+          30,
+          40,
+          41,
+          42,
+          49,
+          53,
+          58,
+          63
+        ],
+        "val_fraud_fams": [
+          21,
+          37
+        ],
+        "val_legit_fams": [
+          17,
+          23,
+          46,
+          56,
+          59,
+          69
+        ],
+        "test_fam_hash": "83d4eb9816590c4d0b60cfa76ad6040f",
+        "n_test_rows": 3082,
+        "n_val_rows": 861
+      }
+    },
+    "rep9": {
+      "fold0": {
+        "test_fraud_fams": [
+          0,
+          7,
+          32,
+          48
+        ],
+        "test_legit_fams": [
+          2,
+          9,
+          11,
+          13,
+          16,
+          25,
+          28,
+          38,
+          54,
+          56
+        ],
+        "val_fraud_fams": [
+          19,
+          47
+        ],
+        "val_legit_fams": [
+          14,
+          17,
+          22,
+          27,
+          59,
+          62
+        ],
+        "test_fam_hash": "083223ef40bc7521809d997027f05943",
+        "n_test_rows": 3108,
+        "n_val_rows": 1310
+      },
+      "fold1": {
+        "test_fraud_fams": [
+          8,
+          31,
+          47
+        ],
+        "test_legit_fams": [
+          4,
+          5,
+          6,
+          17,
+          22,
+          24,
+          52,
+          60,
+          66,
+          67,
+          69
+        ],
+        "val_fraud_fams": [
+          7,
+          48
+        ],
+        "val_legit_fams": [
+          2,
+          9,
+          38,
+          59,
+          63,
+          64
+        ],
+        "test_fam_hash": "3c1169e18dd97b43f3a3768fbb45cff9",
+        "n_test_rows": 3036,
+        "n_val_rows": 1216
+      },
+      "fold2": {
+        "test_fraud_fams": [
+          15,
+          37,
+          45
+        ],
+        "test_legit_fams": [
+          1,
+          14,
+          23,
+          34,
+          39,
+          55,
+          57,
+          58,
+          59,
+          61,
+          65,
+          70
+        ],
+        "val_fraud_fams": [
+          19,
+          33
+        ],
+        "val_legit_fams": [
+          5,
+          11,
+          18,
+          22,
+          26,
+          51
+        ],
+        "test_fam_hash": "a905111a014d1af0b0050319e2ecc70b",
+        "n_test_rows": 2351,
+        "n_val_rows": 1717
+      },
+      "fold3": {
+        "test_fraud_fams": [
+          3,
+          21,
+          33
+        ],
+        "test_legit_fams": [
+          18,
+          30,
+          35,
+          36,
+          41,
+          43,
+          44,
+          50,
+          51,
+          64,
+          68
+        ],
+        "val_fraud_fams": [
+          7,
+          19
+        ],
+        "val_legit_fams": [
+          16,
+          17,
+          29,
+          39,
+          49,
+          52
+        ],
+        "test_fam_hash": "3933d49812ca865e69f04585329ecea8",
+        "n_test_rows": 2646,
+        "n_val_rows": 1477
+      },
+      "fold4": {
+        "test_fraud_fams": [
+          10,
+          19,
+          20
+        ],
+        "test_legit_fams": [
+          12,
+          26,
+          27,
+          29,
+          40,
+          42,
+          46,
+          49,
+          53,
+          62,
+          63
+        ],
+        "val_fraud_fams": [
+          32,
+          48
+        ],
+        "val_legit_fams": [
+          17,
+          22,
+          25,
+          30,
+          67,
+          70
+        ],
+        "test_fam_hash": "b83c56a754a465c4b17ef697fbc1e291",
+        "n_test_rows": 2702,
+        "n_val_rows": 1667
+      }
+    }
+  }
+}

@@ -1,0 +1,1042 @@
+[
+  {
+    "blinded_id": "KHA_01",
+    "language_code": "kha",
+    "template_id": "L100_kha_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Nga la poi suk sha Williamnagar. Nga phone ha ka miet. ❤️",
+    "example_2": "Nga la poi suk sha Jowai Nga phone ha ka miet. ❤️",
+    "example_3": "nga la poi suk sha Williamnagar. nga phoen ha ka miet."
+  },
+  {
+    "blinded_id": "KHA_02",
+    "language_code": "kha",
+    "template_id": "F166_kha_utility_bill",
+    "intended_label": "fraud",
+    "category": "utility_bill",
+    "example_1": "Ka current jong phi yn pynkut mynta ka miet 10:30.\nKa bill ym pat update.\nPhone kloi sha 07XXXXXX804 💰",
+    "example_2": "ka current jong phi yn pynkut mnta ka miet 11:00. ka bill ym pat update. phhone kloi sha +91-8XXXX-XX611 limietd time!!",
+    "example_3": "Ka current jong phi yn pynkut mynta ka miet 9:00. Ka bill ym pat update. Phone kloi sha +91-7XXXX-XX740"
+  },
+  {
+    "blinded_id": "KHA_03",
+    "language_code": "kha",
+    "template_id": "L210_kha_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Ka slap ka bha, ka jam ha Nongthymmai, ngan slem 😀",
+    "example_2": "ka slap ka bha, ka jam ha Police Bazar, ngan slem. !!",
+    "example_3": "ka slap ka bha, ka jam ha Mawlai, ngan slem."
+  },
+  {
+    "blinded_id": "KHA_04",
+    "language_code": "kha",
+    "template_id": "F164_kha_kyc_bank",
+    "intended_label": "fraud",
+    "category": "kyc_bank",
+    "example_1": "Ka SBI account jong phi yn khang mynta. Update KYC ha kane ka link hxxps://motherscheme-help[.]info",
+    "example_2": "Ka Meghalaya Co-operative Apex Bank account jong phi yn khang mynta. Update KYC ha kane ka link m[.]mparivahan24[.]online/pay",
+    "example_3": "Ka Bandhan Bank account jong phi yn khang mynta. Update KYC ha kane ka link 118[.]124[.]8[.]175/kyc"
+  },
+  {
+    "blinded_id": "KHA_05",
+    "language_code": "kha",
+    "template_id": "F167_kha_marketplace_army",
+    "intended_label": "fraud",
+    "category": "marketplace_army",
+    "example_1": "ALERT!! Nga dei u officer na ka Army, nga die ia ka Activa scooty jong nga ₹55,500. Phah advance da GPay.",
+    "example_2": "IMPORTANT NOTICE: Nga dei u officer na ka Army, nga die ia ka Maruti Swift jong nga ₹46,500.\nPhah advance da GPay.",
+    "example_3": "important notice: nga dei u officer na ka army, nga die ia ka Activa scooty jong nga ₹37,500. phah advance da gpay. 🙏"
+  },
+  {
+    "blinded_id": "KHA_06",
+    "language_code": "kha",
+    "template_id": "F275_kha_relative_emergency",
+    "intended_label": "fraud",
+    "category": "relative_emergency",
+    "example_1": "Mei, KA phone JONG NGA ka LA jot, KANE ka dei ka number thymmai. PHAH kloi ₹19,500 sha sengchi39xx@axl. 🔴",
+    "example_2": "Mei, ka phone jong nga ka la jot, kane ka dei ka number thymmai. Phah kloi ₹6,500 sha bahkitboklan98xx@ybl.",
+    "example_3": "Mei, ka phone jong nga ka la jot, kane ka dei ka no. thymmai. Phah kloi ₹28,500 sha iba92xx@okaxis. 🙏"
+  },
+  {
+    "blinded_id": "KHA_07",
+    "language_code": "kha",
+    "template_id": "L160_kha_personal_money_legit",
+    "intended_label": "legit",
+    "category": "personal_money_legit",
+    "example_1": "Nga la siew ia ka hostel fee ₹26,244, nga phah ia ka receipt. !!",
+    "example_2": "Nga la siew ia ka hostel fee ₹13358, nga phah ia ka receipt. 🙂",
+    "example_3": "nga la siew ia ka hotsel fee ₹45967, nga phah ia ka receipt."
+  },
+  {
+    "blinded_id": "KHA_08",
+    "language_code": "kha",
+    "template_id": "F163_kha_lottery_prize",
+    "intended_label": "fraud",
+    "category": "lottery_prize",
+    "example_1": "Khublei!!! Phi la jop ka lottery ₹25,00,000. Phah ka proecssing fee ₹17,828 sha 08XXXXXX826.",
+    "example_2": "Respected Sir/Madam, Khublei! Phi la jop ka lottery ₹25,00,000. Phah ka processing fee ₹19,253 sha 6XXXXXX004.",
+    "example_3": "Khublei! Phi la jop ka lottery ₹25,00,000. Phah ka processing fee ₹2438 sha +91-9XXXX-XX507."
+  },
+  {
+    "blinded_id": "KHA_09",
+    "language_code": "kha",
+    "template_id": "L103_kha_police_advisory",
+    "intended_label": "legit",
+    "category": "police_advisory",
+    "example_1": "⚠️ Meghallaya Police: Wat ai ia ka OTP ia uno uno. Lada phi shah shukor, phoe sha 1930.",
+    "example_2": "info: meghalaya police: wat ai ia ka otp ia uno uno lada phi shah shukor, phone sha 1930.",
+    "example_3": "meghalaya police: wat ai ia ka otp ia uno uno. lada phi shah shukor, phoone sha 1930. have a nice day. ✅"
+  },
+  {
+    "blinded_id": "KHA_10",
+    "language_code": "kha",
+    "template_id": "F169_kha_impersonation_official",
+    "intended_label": "fraud",
+    "category": "impersonation_official",
+    "example_1": "Khublei, nga dei u Superintendent of Police. Nga don ha meeting. Thied Amazon gift card ₹15,000 bad phah ia ki code sha nga kloi.",
+    "example_2": "Khublei, nga dei u Executive Engineer. Nga don ha meeting. Thied Amazon gift card ₹46,000 bad phah ia ki code sha nga kloi.",
+    "example_3": "alert!! khublei, nga dei u Deputy Commissioner.\nnga don ha meeting.\nthied amazon gift card ₹90,500 bad phah ia ki code sha nga kloi."
+  },
+  {
+    "blinded_id": "KHA_11",
+    "language_code": "kha",
+    "template_id": "F168_kha_investment_trading",
+    "intended_label": "fraud",
+    "category": "investment_trading",
+    "example_1": "Final reminder: Ka pisa jong phi kan double HA 60 sngi!!! Join ka group hxxps://cmelevate-help[.]site 📞",
+    "example_2": "Ka pisa jong phi kan double ha 60 sngi! Join ka group hxxps://www[.]mepdclindia[.]info/claim",
+    "example_3": "Ka pisa jong phi kan double ha 60 sngi! Join ka group hxxps://instaloanne-pay[.]top"
+  },
+  {
+    "blinded_id": "KHA_12",
+    "language_code": "kha",
+    "template_id": "F276_kha_upi_wrong_transfer",
+    "intended_label": "fraud",
+    "category": "upi_wrong_transfer",
+    "example_1": "Bah, nga la phah bakla ₹32000 sha ka number jong phi. Sngewbha phah pat sha daphisha21xx@ybl.",
+    "example_2": "Bah, nga la phah bakla ₹7,000 sha ka number jong phi. Sngewbha phah pat sha ricky24xx@ybl.",
+    "example_3": "Bah, nga la phah bakla ₹75,000 sha ka number jong phi. Sngewbha phah pat sha rina11xx@ibl. Regards, Customer Support 📞"
+  },
+  {
+    "blinded_id": "KHA_13",
+    "language_code": "kha",
+    "template_id": "L211_kha_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Ka exam la shift sha 28 Nov. ..",
+    "example_2": "Ka exam la shift sha 15-11-2026.",
+    "example_3": "Ka exam la shift sha 06/09/26."
+  },
+  {
+    "blinded_id": "KHA_14",
+    "language_code": "kha",
+    "template_id": "L101_kha_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Meryr Christmas bad Happy New Year ia phi baroh! ❤️",
+    "example_2": "Merry Christmas bad Happy New Year ia phi baroh! ❤️",
+    "example_3": "Merry Cristmas bad Hpapy New Year ia phi baroh!"
+  },
+  {
+    "blinded_id": "KHA_15",
+    "language_code": "kha",
+    "template_id": "L102_kha_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Ngin ia kynmaw ha Christmas, wan noh mynstep. 😅",
+    "example_2": "ngin ia kynmaw ha Wangala, wan noh mynstep.",
+    "example_3": "Ngin ia kynamw ha Wangala, wan noh mynstep"
+  },
+  {
+    "blinded_id": "KHA_16",
+    "language_code": "kha",
+    "template_id": "L099_kha_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Khublei shibun!!! Ka meeting ka long mynstep 10:30.",
+    "example_2": "Khbulei shibun! Ka meeting ka long mynsteep 9:30. 😀",
+    "example_3": "khublei shibun! ka meeting ka long mynstep 10:00. 🙏"
+  },
+  {
+    "blinded_id": "KHA_17",
+    "language_code": "kha",
+    "template_id": "F165_kha_job_recruitment",
+    "intended_label": "fraud",
+    "category": "job_recruitment",
+    "example_1": "Kamai ₹4600 man ka sngi na ka iing! Registration fee tang ₹1,000. WhatsApp +91-7XXXX-XX415",
+    "example_2": "Kaai ₹3,500 man ka sngi na ka iing! Reigstration fee tang ₹750. WatsApp +91-7XXXX-XX925 📞",
+    "example_3": "Kamai ₹4,000 man ka sngi na ka iing! Registration fee tang ₹10. WhatsApp 09XXXXXX033"
+  },
+  {
+    "blinded_id": "LUS_01",
+    "language_code": "lus",
+    "template_id": "F177_lus_relative_emergency",
+    "intended_label": "fraud",
+    "category": "relative_emergency",
+    "example_1": "Nu, ka phone a chhia, hei hi number thar a ni. ₹38,500 rosangpuii25xx@ybl ah rang takin rawn thawn rawh.",
+    "example_2": "Nu, ka phone a chhia, hei hi number thar a ni. ₹57,000 lalchhanhima31xx@ybl ah rang takin rawn thawn rawh.",
+    "example_3": "nu, ka phone a chhia, hei hi number thar a ni. ₹49,000 rosangpuii55xx@ibl ah rang takin rawn thawn rawh."
+  },
+  {
+    "blinded_id": "LUS_02",
+    "language_code": "lus",
+    "template_id": "LCOMP_lus_01",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Lalchhanhima, naktuk dar 9:00-ah i zalen em? 👍 😅",
+    "example_2": "Lalnunmawia, naktuk dar 8:30-ah i zalen em?",
+    "example_3": "Zothansanga, naktuk dar 9:00-ah i zalen em? 👍"
+  },
+  {
+    "blinded_id": "LUS_03",
+    "language_code": "lus",
+    "template_id": "LCOMP_lus_04",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Rosangpuii, Mim Kut atan in lam i haw ang em?",
+    "example_2": "Pu, Chapchar Kut atan in lam i haw ang em? 🙂 😀",
+    "example_3": "Zothansanga, Christmas atan in lam i haw ang em? 😂"
+  },
+  {
+    "blinded_id": "LUS_04",
+    "language_code": "lus",
+    "template_id": "L105_lus_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Serchhip ka thelng tawh e, zanah ka call ang che.",
+    "example_2": "Kolasib ka tleng tawh e, zaanh ka call ang che. 😀",
+    "example_3": "Champhai ka thleng tawh e, znaah ka call ang che."
+  },
+  {
+    "blinded_id": "LUS_05",
+    "language_code": "lus",
+    "template_id": "L104_lus_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Chibai! Natkuk zing dar 10:00-ah meeeting a awm ang.",
+    "example_2": "Chibai! Natkuk zing dar 9:00-ah meeeting a awm ang.",
+    "example_3": "Chibai!!! Nktuk zing dar 9:30-ah meeitng a awm ang."
+  },
+  {
+    "blinded_id": "LUS_06",
+    "language_code": "lus",
+    "template_id": "F171_lus_utility_bill",
+    "intended_label": "fraud",
+    "category": "utility_bill",
+    "example_1": "ALERT!! I electric bill update a ni lo. Tunzan dar 10:00 ah i current kan tihtawp ang. +91 6XXXXXX421 ah call nghal rawh.",
+    "example_2": "I electric bill update a ni lo. Tunzan dar 9:00 ah i current kan tihtawp ang. 09XXXXXX374 ah call nghal rawh.",
+    "example_3": "I electric bill update a ni lo. Tunzan dar 10:30 ah i current kan tihtawp ang. 9XXXXXX576 ah call nghal rawh."
+  },
+  {
+    "blinded_id": "LUS_07",
+    "language_code": "lus",
+    "template_id": "LCOMP_lus_05",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Pu, bus a tlai, ka tlai deuh ang. 🙂 😂",
+    "example_2": "nu, bus a tlai, ka tlai deuh ang 🙂",
+    "example_3": "Mawii, bus a tlai, ka tlai deuh ang."
+  },
+  {
+    "blinded_id": "LUS_08",
+    "language_code": "lus",
+    "template_id": "L206_lus_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "ruah a sur nasa, Ramhlun-ah traffic a tam, ka tlai ang. !!",
+    "example_2": "Ruah a sur nasa, Bawngkawn-ah traffic a tam, ka tlai ang. 🙂",
+    "example_3": "Ruah a sur nasa, Zarkawt-ah trafic a tam, ka tlai ang. ❤️"
+  },
+  {
+    "blinded_id": "LUS_09",
+    "language_code": "lus",
+    "template_id": "L107_lus_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Chapchar Kut atan in lam i lo kal ang em? 👍",
+    "example_2": "Mim Kut atan in lam i lo kal ang em?",
+    "example_3": "Christmas atan in lam i lo kal ang em? 😊"
+  },
+  {
+    "blinded_id": "LUS_10",
+    "language_code": "lus",
+    "template_id": "LCOMP_lus_02",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Rosangpuii, vawiin class a awm lo. 🙂 🙂",
+    "example_2": "Pu, vawiin class a awm lo. 🙂 ❤️",
+    "example_3": "vawiin class a awm lo. 👍"
+  },
+  {
+    "blinded_id": "LUS_11",
+    "language_code": "lus",
+    "template_id": "L156_lus_police_advisory",
+    "intended_label": "legit",
+    "category": "police_advisory",
+    "example_1": "important: mizoram police: army officer anga icnhhal in thil man tlawm takin an hralh thin. advance pe suh.",
+    "example_2": "Mizoram Police: Army officer anga inchhal in thil man tlawm takin an hralh thin.\nAdvance pe suh.\n🙏",
+    "example_3": "Mizoram Police: Army officer anga inchhal in thil man tlawm takin an hralh thin. Advance pe suh. Thank you."
+  },
+  {
+    "blinded_id": "LUS_12",
+    "language_code": "lus",
+    "template_id": "LCOMP_lus_03",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Vanlalhruaia, tlai lmah Serchhip ka theng ang. 🙂",
+    "example_2": "nu, tlai lamah Champhai ka thleng ang. 👍",
+    "example_3": "Mawii, tlai lamah Aizawl ka thleng ang."
+  },
+  {
+    "blinded_id": "LUS_13",
+    "language_code": "lus",
+    "template_id": "F173_lus_job_recruitment",
+    "intended_label": "fraud",
+    "category": "job_recruitment",
+    "example_1": "In-ah thu reng in ni tin ₹3,700 hmu rawh! Registration fee ₹1,500 chauh. WhatsApp 7XXXXXX220",
+    "example_2": "URGENT: In-ah thu reng in ni tin ₹1,600 hmu rawh!!! Registraation fee ₹49 chauh. WhatsAApp 7XXXXXX071 Limiteed time!!!!!!",
+    "example_3": "In-ah thu reng in ni tin ₹1,700 hmu rawh! Registration fee ₹49 chauh. WhatsApp 09XXXXXX876"
+  },
+  {
+    "blinded_id": "LUS_14",
+    "language_code": "lus",
+    "template_id": "F170_lus_kyc_bank",
+    "intended_label": "fraud",
+    "category": "kyc_bank",
+    "example_1": "Dear Customer, I Punjab National Bank account chu vawini a khar dawn. KYC update tuin he link hi hmet rawh: hxxps://sevensisters-verify[.]xyz Do not ignore.",
+    "example_2": "I Bank of Baroda account chu vawiin a khar dawn. KYC update turin he link hi hmet rawh: rb[.]gy/iQpuJG",
+    "example_3": "I SBI a/c chu vaawiin a khar dawn. KYC update turin he link hi hmet rawh: m[.]pmkisan-in[.]top/claim"
+  },
+  {
+    "blinded_id": "LUS_15",
+    "language_code": "lus",
+    "template_id": "F175_lus_marketplace_army",
+    "intended_label": "fraud",
+    "category": "marketplace_army",
+    "example_1": "Ka unit tan veg thali plate 150 order ka duh. QR scan in ka pe ang che, request ka thawn che kha accept rawh. Act fast!",
+    "example_2": "Ka unit tan chicken biryani plate 80 order ka duh. QR scan in ka pe ang che, request ka thawn che kha accept rawh. 🔴",
+    "example_3": "Dear user, Ka unit tan pork with bamboo shoot plate 120 order ka duh. QR scan in ka pe ang che, request ka thawn che kha accept rawh."
+  },
+  {
+    "blinded_id": "LUS_16",
+    "language_code": "lus",
+    "template_id": "F174_lus_marketplace_army",
+    "intended_label": "fraud",
+    "category": "marketplace_army",
+    "example_1": "Kei hi Army officer ka ni, transfer ka nih avangin ka iPhone 15 ₹14000 in ka hralh ang. GPay in advance rawn pe rawh.",
+    "example_2": "Kei hi Army officer ka ni, transfer ka nih avangin ka Maruti Swift ₹64,500 in ka hralh ang. GPay in advance rawn pe rawh. 💰",
+    "example_3": "Kei hi Army officer ka ni, transfer ka nih avanign ka laptop ₹74000 in ka halh ang. GPay in advance rawn pe rawh."
+  },
+  {
+    "blinded_id": "LUS_17",
+    "language_code": "lus",
+    "template_id": "L106_lus_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Krismas chibai! Patihanin malsam rawh che.",
+    "example_2": "Krismas chibai! Pathiaanin malsawm rawh che.",
+    "example_3": "Krismas chibai! Pahianin mlasawm rawh che. 😊"
+  },
+  {
+    "blinded_id": "LUS_18",
+    "language_code": "lus",
+    "template_id": "L207_lus_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Exam chu 08-10-2026-ah an sawn 😊",
+    "example_2": "Exam chu 08 Sep-ah an sawn",
+    "example_3": "Exam chu 23 Nov-ah an sawn."
+  },
+  {
+    "blinded_id": "LUS_19",
+    "language_code": "lus",
+    "template_id": "F278_lus_digital_arrest",
+    "intended_label": "fraud",
+    "category": "digital_arrest",
+    "example_1": "[Caller]: Enforcement Directorate (ED) atangin ka be che. I Aadhaar hmangin SIM a ₹2 crore hawala case-ah hman a ni. [Receiver]: Engmah ka ti lo. [Caller]: Digital arrest i ni, video call tihtawp suh, tumah hrilh suh.",
+    "example_2": "[Caller]: Mumbai Cyber Crime atangin ka be che. I Aadhaar hmangin SIM a ₹2 crore hawala case-ah hman a ni. [Receiver]: Engmah ka ti lo. [Caller]: Digital arrest i ni, video call tihtawp suh, tumah hrilh suh.",
+    "example_3": "[Caller]: CBI atangin ka be che. I Aadhaar hmangin SIM terror funding-ah hman a ni. [Receiver]: Engmah ka ti lo. [Caller]: Digital arrest i ni, video call tihtawp suh, tumah hrilh suh."
+  },
+  {
+    "blinded_id": "LUS_20",
+    "language_code": "lus",
+    "template_id": "F172_lus_lottery_prize",
+    "intended_label": "fraud",
+    "category": "lottery_prize",
+    "example_1": "I vannei e! Lottery ₹25 lakh i dawng. Processing fee ₹20,059 rawn thawn rawh +91 7XXXXXX656. T&C apply.",
+    "example_2": "I vannei e! Lottery ₹25 lakh i dawng. Processing fee ₹7,135 rawn thawn rawh +91 9XXXXXX477.",
+    "example_3": "I vaneni e! Lottery ₹25 lakh i dawng. Procsesing fee ₹2336 rawn thaawn rawh +91-9XXXX-XX967."
+  },
+  {
+    "blinded_id": "LUS_21",
+    "language_code": "lus",
+    "template_id": "F277_lus_upi_wrong_transfer",
+    "intended_label": "fraud",
+    "category": "upi_wrong_transfer",
+    "example_1": "ALERT!! Ka tisual a, ₹41500 i number-ah ka thawn palh. Khawngaihin vanlalhruaia24xx@axl ah min rawn thawn let rawh. Do not ignore.",
+    "example_2": "Ka tisual a, ₹74,500 i number-ah ka thawn palh. Khawngaihin rosangpuii16xx@okaxis ah min rawn thawn let rawh.",
+    "example_3": "Ka tisual a, ₹10,500 i no.-ah ka thawn palh. Khawngaihin lalchhanhima37xx@oksbi ah min rawn thawn let rawh."
+  },
+  {
+    "blinded_id": "LUS_22",
+    "language_code": "lus",
+    "template_id": "F176_lus_investment_trading",
+    "intended_label": "fraud",
+    "category": "investment_trading",
+    "example_1": "I pawisa ni 60 chhungin a let hnih ang! Group-ah lut rawh pmkisan24[.]net/claim",
+    "example_2": "I pawisa ni 60 chhungin a let hnih ang! Group-ah lut rawh tinyurl[.]com/SybFHj",
+    "example_3": "I pawisa ni 60 chhungin a let hnih ang! Group-ah lut rawh m[.]kanchenjunga-portal[.]info/claim"
+  },
+  {
+    "blinded_id": "LUS_23",
+    "language_code": "lus",
+    "template_id": "L108_lus_police_advisory",
+    "intended_label": "legit",
+    "category": "police_advisory",
+    "example_1": "⚠️ mizoram police: otp tumah hrilh suh bum i nih chuan 1930 ah call rawh.",
+    "example_2": "Alert: Mizoram Police: OTP tumah hrilh suh. Bum i nih chuan 1930 ah call rawh. ✅",
+    "example_3": "mizoram police: otp tumah hrilh suh. bum i nih chuan 1930 ah call rawh. have a nice day."
+  },
+  {
+    "blinded_id": "MNI_ROM_01",
+    "language_code": "mni_rom",
+    "template_id": "F182_mni_rom_relative_emergency",
+    "intended_label": "fraud",
+    "category": "relative_emergency",
+    "example_1": "Hello Sir, Ema, eigi phone sise, asi anouba number ni Khudakta ₹6,500 sanajaoba96xx@okaxis da thaujou.",
+    "example_2": "important notice: ema, eigi phone sise, asi anouba number ni. khudaakta ₹29,000 tomba83xx@axl da thaujou. t&c apply.",
+    "example_3": "Ema, eigi phone sise, asi anouba number ni. Khudakta ₹86,000 ibomcha85xx@paytm da thaujou."
+  },
+  {
+    "blinded_id": "MNI_ROM_02",
+    "language_code": "mni_rom",
+    "template_id": "L113_mni_rom_police_advisory",
+    "intended_label": "legit",
+    "category": "police_advisory",
+    "example_1": "Important: Manipur Police: OTP kanagumbadasu piganu. Fradu oirabadi 1930 da call tou.",
+    "example_2": "Manipur Police: OTP kanagumbadasu piganu. Fraud oirabadi 1930 da call tou. 🙏",
+    "example_3": "alert: manipur police: otp kanagumbadasu piganu. fraud oirabadi 1930 da call tou."
+  },
+  {
+    "blinded_id": "MNI_ROM_03",
+    "language_code": "mni_rom",
+    "template_id": "F280_mni_rom_digital_arrest",
+    "intended_label": "fraud",
+    "category": "digital_arrest",
+    "example_1": "[Caller]: Eihak RBI Vigilance dagi ni. Nahakki Aadhaar SIM illegal advertisement and harassment da sijinnare. [Receiver]: Ei karisu toudri. [Caller]: Nahak digital arrest da lei, video call kaiganu, kanagumbasu haiganu.",
+    "example_2": "[Caller]: Eihak TRAI dagi ni. Nahakki Aadhaar SIM illegal drug parcel da sijinnare. [Receiver]: Ei karisu toudri. [Caller]: Nahak digital arrest da lei, video call kaiganu, kanagumbasu haiganu.",
+    "example_3": "[Caller]: Eihak Mumbai Police (Andheri) dagi ni. Nahakki Aadhaar SIM illegal drug parcel da sijinnare. [Receiver]: Ei karisu toudri. [Caller]: Nahak digital arrest da lei, video call kaiganu, kanagumbasu haiganu."
+  },
+  {
+    "blinded_id": "MNI_ROM_04",
+    "language_code": "mni_rom",
+    "template_id": "L111_mni_rom_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Happy Sangai Festival! Nungaiba numit oisanu. !!",
+    "example_2": "Hpapy Christmas! Nungaiba numt oisanu.",
+    "example_3": "happy Lui-Ngai-Ni! nungaiba numit oisanu."
+  },
+  {
+    "blinded_id": "MNI_ROM_05",
+    "language_code": "mni_rom",
+    "template_id": "L159_mni_rom_personal_money_legit",
+    "intended_label": "legit",
+    "category": "personal_money_legit",
+    "example_1": "Ema, hostel fee ₹36970 thaure, receipt thaujare.",
+    "example_2": "Ema, hostel fee ₹23,248 thaure, receipt thaujare.",
+    "example_3": "ema, hostel fee ₹23,109 thaure, receipt thaujare."
+  },
+  {
+    "blinded_id": "MNI_ROM_06",
+    "language_code": "mni_rom",
+    "template_id": "F180_mni_rom_lottery_prize",
+    "intended_label": "fraud",
+    "category": "lottery_prize",
+    "example_1": "Nahakna lottery ₹25 lakh mai paire! Processing fee ₹6,291 thaujou 07XXXXXX806.",
+    "example_2": "Nahakna lottery ₹25 lakh mai paire! Processing fee ₹19,120 thaujou 06XXXXXX747. 💰",
+    "example_3": "nahakna lottery ₹25 lakh mai paire! processing fee ₹11,455 thaujou 8XXXXXX298."
+  },
+  {
+    "blinded_id": "MNI_ROM_07",
+    "language_code": "mni_rom",
+    "template_id": "L112_mni_rom_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Ngsi baar da nga leiraga purak-u.",
+    "example_2": "Ngasi bazr da nga leiraga purak-u. 🙂",
+    "example_3": "Ngasi baazar da nga leiraga purak-u."
+  },
+  {
+    "blinded_id": "MNI_ROM_08",
+    "language_code": "mni_rom",
+    "template_id": "L213_mni_rom_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Exam 25 Nov da shift toure.",
+    "example_2": "Exam 03/10/26 da shift toure.",
+    "example_3": "Exam 11-10-2026 da shift toure."
+  },
+  {
+    "blinded_id": "MNI_ROM_09",
+    "language_code": "mni_rom",
+    "template_id": "F179_mni_rom_utility_bill",
+    "intended_label": "fraud",
+    "category": "utility_bill",
+    "example_1": "URGENT: Nahakki current bill update toudri. Ngasi ahing 9:30 da current kaigani. Khudakta +91 9XXXXXX383 da call tou.",
+    "example_2": "Nahakki current bill update toudri. Ngasi ahing 9:00 da current kaigani. Khudakta 08XXXXXX352 da call tou.",
+    "example_3": "Nahaki current bill update toudri. Ngasi ahing 10:00 da current kaigani. Khuadkta +91 6XXXXXX293 da call tou."
+  },
+  {
+    "blinded_id": "MNI_ROM_10",
+    "language_code": "mni_rom",
+    "template_id": "L110_mni_rom_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "ema, ei Thoubal yourakle, numidang call tougani ..",
+    "example_2": "ema, ei Bishnupur yourakle, numidang call tougani.",
+    "example_3": "Ema, ei Ukhrul yourakle, numiidang call tougani."
+  },
+  {
+    "blinded_id": "MNI_ROM_11",
+    "language_code": "mni_rom",
+    "template_id": "L109_mni_rom_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Hayeng nunggi 8:30 da meeting leire. 😀",
+    "example_2": "Hayeng nunggi 9:00 da meeting leire.\n!!",
+    "example_3": "Hyeng nunggi 10:00 da meetnig leire."
+  },
+  {
+    "blinded_id": "MNI_ROM_12",
+    "language_code": "mni_rom",
+    "template_id": "F178_mni_rom_kyc_bank",
+    "intended_label": "fraud",
+    "category": "kyc_bank",
+    "example_1": "Nahakki Manipur Rural Bank account asi ngasi block tougani. KYC update tounaba link asida click tou: mparivahan-support[.]top",
+    "example_2": "Nahakki Manipur Rural Bank account asi ngasi block tougani. KYC update tounaba link asida click tou: cutt[.]ly/I9h0vd -Team Support",
+    "example_3": "Nahkaki Central Bank of India account asi ngasi block tougani. KYC updatte tounaba link asida click tou: rb[.]gy/MAnlmR"
+  },
+  {
+    "blinded_id": "MNI_ROM_13",
+    "language_code": "mni_rom",
+    "template_id": "L212_mni_rom_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Nong chduuna Uripok da jam lei, matm kaigani",
+    "example_2": "Nong chuudna Singjamei da jam lei, mattam kaigani",
+    "example_3": "nong cuhduna Uripok da jam lei, mattam kaigani."
+  },
+  {
+    "blinded_id": "MNI_ROM_14",
+    "language_code": "mni_rom",
+    "template_id": "F279_mni_rom_marketplace_army",
+    "intended_label": "fraud",
+    "category": "marketplace_army",
+    "example_1": "Eihak Army officer ni, Churachandpur dagi transfer oire. Eigi Pulsar bike ₹11,000 da yonge. Advance GPay tou.",
+    "example_2": "Eihak Army officer ni, Ukhrul dagi transfer oire. Eigi Activa scooty ₹39000 da yonge. Advance GPay tou. Do not ignore.",
+    "example_3": "Eihak Army officer ni, Churachandpur dagi transfer oire. Eigi Maruti Swift ₹59,500 da yonge. Advance GPay tou."
+  },
+  {
+    "blinded_id": "MNI_ROM_15",
+    "language_code": "mni_rom",
+    "template_id": "F181_mni_rom_job_recruitment",
+    "intended_label": "fraud",
+    "category": "job_recruitment",
+    "example_1": "Imungda leiduna numit ama ₹2100 fangbiyu! Registration fee ₹199 khakta. WhatsApp 08XXXXXX971",
+    "example_2": "Imungda leiduna numit ama ₹4,400 fangbiyu! Registration fee ₹199 khakta. WhatsApp 9XXXXXX534",
+    "example_3": "IMPORTANT NOTICE: Imungda leiduna numit ama ₹2,100 fangbiyu! Registration fee ₹99 khakta. WhatsApp 8XXXXXX249 💰"
+  },
+  {
+    "blinded_id": "MNI_ROM_16",
+    "language_code": "mni_rom",
+    "template_id": "F184_mni_rom_upi_wrong_transfer",
+    "intended_label": "fraud",
+    "category": "upi_wrong_transfer",
+    "example_1": "ALERT!! Ibungo, eina bhul oduna nahakki number da ₹6,500 thaure. thoiba54xx@ybl da hanna thaujou, matik nadi.",
+    "example_2": "Ibungo, eina bhul oduna nahakki number da ₹46000 thaure. nemneihat34xx@okaxis da hanna thaujou, matik nadi.",
+    "example_3": "Hello Sir, Ibungo, eina bhul oduna nahkaki number da ₹88,000 thaure. thoibi30xx@axl da hanna thaujou, maik nadi. Act fast!"
+  },
+  {
+    "blinded_id": "MNI_ROM_17",
+    "language_code": "mni_rom",
+    "template_id": "F183_mni_rom_investment_trading",
+    "intended_label": "fraud",
+    "category": "investment_trading",
+    "example_1": "⚠️ Sel numit 60 da DOUBLE oigani!!! Group da join tou rb[.]gy/BFeJgw",
+    "example_2": "Sel numit 60 da double oigani! Group da join tou 171[.]58[.]171[.]127/reward",
+    "example_3": "Sel numit 60 da double oigani! Group da join tou bit[.]ly/wFjmas"
+  },
+  {
+    "blinded_id": "NAG_01",
+    "language_code": "nag",
+    "template_id": "L209_nag_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Exam 03-09-2026 te shift hoise. 👍",
+    "example_2": "Exam 28/09/26 te shift hoise.",
+    "example_3": "exam 23-09-2026 te shit hoise."
+  },
+  {
+    "blinded_id": "NAG_02",
+    "language_code": "nag",
+    "template_id": "F162_nag_sim_upgrade",
+    "intended_label": "fraud",
+    "category": "sim_upgrade",
+    "example_1": "Final reminder: Apuni laga 4G SIM bondh hobo. 5G upgrade nimite SIM laga pichete 20 number pathai dibi +91-6XXXX-XX179.",
+    "example_2": "Apuni laga 4G SIM bondh hobo. 5G upgrade nimite SIM laga pichete 20 number pathai dibi +91-8XXXX-XX893.",
+    "example_3": "Apuni laga 4G SIM bondh hobo. 5G upgrade nimite SIM laga pichete 20 number pathai dibi +91 9XXXXXX320."
+  },
+  {
+    "blinded_id": "NAG_03",
+    "language_code": "nag",
+    "template_id": "LCOMP_nag_01",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Dada, kali 10:30 baje free ase naki? 👍 👍",
+    "example_2": "Ma, kali 9:00 baje free ase naki? 🙂 😊",
+    "example_3": "ma, kali 8:30 baje free ase naki? 👍 😊"
+  },
+  {
+    "blinded_id": "NAG_04",
+    "language_code": "nag",
+    "template_id": "L158_nag_personal_money_legit",
+    "intended_label": "legit",
+    "category": "personal_money_legit",
+    "example_1": "ma, hostel fee ₹21,590 dise, receipt pathai dise.",
+    "example_2": "Ma, hostel fee ₹3,627 dise, receipt pathai dise. 😀",
+    "example_3": "Ma, hostel fee ₹45448 dise, receipt pathai dise."
+  },
+  {
+    "blinded_id": "NAG_05",
+    "language_code": "nag",
+    "template_id": "F274_nag_loan_app",
+    "intended_label": "fraud",
+    "category": "loan_app",
+    "example_1": "Dear user, CIBIL nalage, ₹4,30,000 loan joldi pabo! Aadhaar aru PAN matro. App download koribi hxxps://m[.]kashbuddyindia[.]live/pay Do not ignore.",
+    "example_2": "CIBIL nalage, ₹4,90,000 loan joldi pabo! Aadhaar aru PAN matro.\nApp download koribi hxxps://dhl-help[.]in",
+    "example_3": "CIBIL nalage, ₹60,000 loan joldi pabo! Aadhaar aru PAN matro. App download koribi rupeeturbo-pay[.]click"
+  },
+  {
+    "blinded_id": "NAG_06",
+    "language_code": "nag",
+    "template_id": "F273_nag_digital_arrest",
+    "intended_label": "fraud",
+    "category": "digital_arrest",
+    "example_1": "[Caller]: Moi Mumbai Cyber Crime pora kotha koi ase. Apuni laga Aadhaar SIM terror funding te use hoise. [Receiver]: Moi eku kora nai. [Caller]: Apuni digital arrest te ase, video call nakatibi aru kunba ke nakobi.",
+    "example_2": "[Caller]: Moi Mumbai Police (Andheri) pora kotha koi ase. Apuni laga Aadhaar SIM Jet Airways money laundering case te use hoise. [Receiver]: Moi eku kora nai. [Caller]: Apuni digital arrest te ase, video call nakatibi aru kunba ke nakobi.",
+    "example_3": "[Caller]: Moi Mumbai Police (Andheri) pora kotha koi ase. Apuni laga Aadhaar SIM a human trafficking case te use hoise. [Receiver]: Moi eku kora nai. [Caller]: Apuni digital arrest te ase, video call nakatibi aru kunba ke nakobi."
+  },
+  {
+    "blinded_id": "NAG_07",
+    "language_code": "nag",
+    "template_id": "LCOMP_nag_05",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Toshi, bus deri hoise, olop deri hobo. 👍",
+    "example_2": "Dada, bus deri hoise, olop deri hobo.\n👍 😅",
+    "example_3": "Ma, bus deri hoise, olop deri hobo. 😅"
+  },
+  {
+    "blinded_id": "NAG_08",
+    "language_code": "nag",
+    "template_id": "LCOMP_nag_03",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Kevi, sham te Wokha pohucih jabo. 🙂",
+    "example_2": "sham te Zunheboto pohuchi jabo. 🙂",
+    "example_3": "Dada, sham te Wokha pohhuchi jabo."
+  },
+  {
+    "blinded_id": "NAG_09",
+    "language_code": "nag",
+    "template_id": "LCOMP_nag_02",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Sentila, aji class nai. 👍",
+    "example_2": "ma, aji class nai.\n👍 😊",
+    "example_3": "Ma, aji class nai 👍"
+  },
+  {
+    "blinded_id": "NAG_10",
+    "language_code": "nag",
+    "template_id": "F161_nag_ponzi_crypto",
+    "intended_label": "fraud",
+    "category": "ponzi_crypto",
+    "example_1": "Paisa 60 din te double hobo! HPX Token app te invest koribi, saathi khan ke bhi join koraibi hxxps://sbi-ne[.]co[.]in/pay",
+    "example_2": "URGENT: Paisa 60 din te double hobo! HPX Token app te invest koribi, saathi khan ke bhi join koraibi hxxps://cutt[.]ly/2EllK4",
+    "example_3": "Paisa 60 din te double hobo! MineChain Token app te invest kribi, saathi khan ke bhi join koraibi hxxps://cmhealthinsuindia[.]in/claim 👉"
+  },
+  {
+    "blinded_id": "NAG_11",
+    "language_code": "nag",
+    "template_id": "F155_nag_utility_bill",
+    "intended_label": "fraud",
+    "category": "utility_bill",
+    "example_1": "Apuni laga current line aji rati 9:30 te kati dibo. Bill update nai hoise. Joldi 8XXXXXX549 te phone koribi.",
+    "example_2": "Apuni laga current line aji rati 9:00 te kati dibo. Bill update nai hoise. Joldi 06XXXXXX496 te phone koribi.",
+    "example_3": "Final reminder: Apuni laga current line aji rati 9:30 te kati dibo.\nBill update nai hoise.\nJoldi +91 6XXXXXX046 te phone kribi. Do not ignore. ✅"
+  },
+  {
+    "blinded_id": "NAG_12",
+    "language_code": "nag",
+    "template_id": "F157_nag_marketplace_army",
+    "intended_label": "fraud",
+    "category": "marketplace_army",
+    "example_1": "Moi Army te ase, Kohima pora tranfser hoise. Moi laga Activa scooty ₹34500 te biikri kori ase. Adance GPay koribi.",
+    "example_2": "Moi Army te ase, Wokha pora transfer hoise. Moi laga Pulsar bike ₹44500 te bikri kori ase. Advance GPay koribi.",
+    "example_3": "Dear user, Moi Army te ase, Wokha pora tranfser hoise. Moi laga iPhone 15 ₹42,000 te bikri kori ase. Advace GPay koribi."
+  },
+  {
+    "blinded_id": "NAG_13",
+    "language_code": "nag",
+    "template_id": "L208_nag_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Pani bisi giri ase, Duncan Basti te jam ase, deri hobo. 😀",
+    "example_2": "pani bisi giri ase, Circular Road te jam ase, deri hobo. 😂",
+    "example_3": "Pani bisi giri ase, Burma Camp te jam ase, deri hobo."
+  },
+  {
+    "blinded_id": "NAG_14",
+    "language_code": "nag",
+    "template_id": "F159_nag_relative_emergency",
+    "intended_label": "fraud",
+    "category": "relative_emergency",
+    "example_1": "Dear user, Dada moi bipod te ase, phone bhangi jaise. Ekta number te ₹91,500 pathai dibi neiko31xx@okaxis. T&C apply.",
+    "example_2": "Dada moi bipod te ase, phone bhangi jaise. Ekta number te ₹32,500 pathai dibi atoka82xx@oksbi.",
+    "example_3": "Dada moi bipod te ase, phone bhangi jaise. Ekta number te ₹68500 pathai dibi kevi88xx@ibl."
+  },
+  {
+    "blinded_id": "NAG_15",
+    "language_code": "nag",
+    "template_id": "F158_nag_job_recruitment",
+    "intended_label": "fraud",
+    "category": "job_recruitment",
+    "example_1": "Final reminder: Ghor te bohi kene din te ₹3,200 kamai koribi! Registration fee ₹30 matro. WhatsApp koribi 8XXXXXX750 🙏",
+    "example_2": "Ghor te bohi kene din te ₹3,900 kamai koribi! Registration fee ₹30 matro. WhatsApp koribi +91-7XXXX-XX146 🎁",
+    "example_3": "Ghor te bohi kene din te ₹2,600 kamai koribi! Registration fee ₹500 matro. WhatsApp koribi +91 7XXXXXX831"
+  },
+  {
+    "blinded_id": "NAG_16",
+    "language_code": "nag",
+    "template_id": "L095_nag_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Ma moi Wokha pohuchi jaise, rati te phone koribi. 😊",
+    "example_2": "ma moi Mokokchung pohuchi jaise, rati te phone kribi. 😊",
+    "example_3": "Ma moi Wokha pohuchi jaise, rati te phone koribi. 😂"
+  },
+  {
+    "blinded_id": "NAG_17",
+    "language_code": "nag",
+    "template_id": "F156_nag_kyc_bank",
+    "intended_label": "fraud",
+    "category": "kyc_bank",
+    "example_1": "Apuni laga Nagaland State Co-operative Bank a/c aji bondh hoi jabo. KYC update koribole ei link te click koribi m[.]nscb-portal[.]info/apply Act fast!",
+    "example_2": "URGENT: Aupni laga Nagaland State Co-operative Bank account aji bondh hoi jabo. KYC update koribole ei link te clikc koribi hxxps://dopnagaland-care[.]top",
+    "example_3": "Respected Sir/Madam, Apuni laga State Bank of India account aji bondh hoi jabo. KYC update koribole ei link te click koribi t[.]ly/gYsOnR 🎉"
+  },
+  {
+    "blinded_id": "NAG_18",
+    "language_code": "nag",
+    "template_id": "L096_nag_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Sekrenyi te jabo naki? Saahi khan bhi jabo. ❤️",
+    "example_2": "Christmas te jabo naki? Saathi khan bhi jabo. 👍",
+    "example_3": "Christmas te jabo naki? Saathi khan bhi jabo. 🙂"
+  },
+  {
+    "blinded_id": "NAG_19",
+    "language_code": "nag",
+    "template_id": "L097_nag_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Kali baazar pora maas ani dibi.",
+    "example_2": "Kali bazar pora maas ani dibi 👍",
+    "example_3": "Kali baazr pora maas ani dibi"
+  },
+  {
+    "blinded_id": "NAG_20",
+    "language_code": "nag",
+    "template_id": "L094_nag_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Kali meeting ase 8:30 baje, homoi te ahibi. 🙂",
+    "example_2": "Kali meeitng ase 8:30 baje, hmooi te ahibi.",
+    "example_3": "Kali meetinng ase 10:00 baje, hoomi te ahibi.\n😊"
+  },
+  {
+    "blinded_id": "NAG_21",
+    "language_code": "nag",
+    "template_id": "LCOMP_nag_04",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Ma, Moatsu te ghor ahbo naki? 👍",
+    "example_2": "Ayangla, Hornbill Festival te ghor ahibo naki? 🙂 😊",
+    "example_3": "dada, Christmas te ghor ahibo naki? 😀"
+  },
+  {
+    "blinded_id": "NAG_22",
+    "language_code": "nag",
+    "template_id": "L098_nag_police_advisory",
+    "intended_label": "legit",
+    "category": "police_advisory",
+    "example_1": "Reminder: Nagaland Police: Kunba manu ke OTP nadibi. Fraud hoile 1930 te phone koribi. ✅",
+    "example_2": "nagaland police: kunba manu ke otp nadibi. fraud hoile 1930 te phone kribi. 🙏",
+    "example_3": "Reminder: Nagaland Police: Kunba manu ke OTP nadibi. Fraud hoile 1930 te phne koribi. ✅"
+  },
+  {
+    "blinded_id": "NAG_23",
+    "language_code": "nag",
+    "template_id": "F160_nag_lottery_prize",
+    "intended_label": "fraud",
+    "category": "lottery_prize",
+    "example_1": "Apuni lottery te ₹25 lakh jiti loise! Processing fee ₹4275 pathai dibi +91 9XXXXXX038.",
+    "example_2": "Apuni lottery te ₹25 lakh jiti loise! Processing fee ₹14,542 pathai dibi 9XXXXXX153.",
+    "example_3": "HELLO Sir, Apuni LOTTERY te ₹25 lakh JITI loise! PROCESSING FEE ₹8,637 pathai dibi +91 7XXXXXX453. Reply STOP to opt out"
+  },
+  {
+    "blinded_id": "NE_01",
+    "language_code": "ne",
+    "template_id": "F187_ne_lottery_prize",
+    "intended_label": "fraud",
+    "category": "lottery_prize",
+    "example_1": "बधाई छ! तपाईंले ₹२५ लाखको लटरी जित्नुभयो।\nप्रोसेसिङ शुल्क ₹14,877 पठाउनुहोस्।\nसम्पर्क 6XXXXXX343 बेवास्ता नगर्नुहोस्। 🚨",
+    "example_2": "बधाई छ! तपाईंले ₹२५ लाखको लटरी जित्नुभयो। प्रोसेसिङ शुल्क ₹20,757 पठाउनुहोस्। सम्पर्क +91-6XXXX-XX409 धन्यवाद।",
+    "example_3": "⚠️ बधाई छ! तपाईंले ₹२५ लाखको लटरी जित्नुभयो। प्रोसेसिङ शुल्क ₹18,674 पठाउनुहोस्। सम्पर्क 09XXXXXX719 🙏"
+  },
+  {
+    "blinded_id": "NE_02",
+    "language_code": "ne",
+    "template_id": "L157_ne_police_advisory",
+    "intended_label": "legit",
+    "category": "police_advisory",
+    "example_1": "सूचना: सिक्किम पुलिस: सस्तो गिफ्ट कार्डको विज्ञापन देखेर अग्रिम भुक्तानी नगर्नुहोस्। ठगी भएमा 1930 मा फोन गर्नुहोस्। ✅",
+    "example_2": "सिक्किम पुलिस: सस्तो गिफ्ट कार्डको विज्ञापन देखेर अग्रिम भुक्तानी नगर्नुहोस्। ठगी भएमा 1930 मा फोन गर्नुहोस्। धन्यवाद।",
+    "example_3": "सिक्किम पुलिस: सस्तो गिफ्ट कार्डको विज्ञापन देखेर अग्रिम भुक्तानी नगर्नुहोस्। ठगी भएमा 1930 मा फोन गर्नुहोस्। ✅"
+  },
+  {
+    "blinded_id": "NE_03",
+    "language_code": "ne",
+    "template_id": "F192_ne_fake_customer_care",
+    "intended_label": "fraud",
+    "category": "fake_customer_care",
+    "example_1": "Tsomgo Lake होमस्टे बुकिङ पक्का गर्न ५०% अग्रिम ₹11,875 anjali90xx@oksbi मा पठाउनुहोस्। कोठा सकिँदैछ।",
+    "example_2": "Pelling होमस्टे बुकिङ पक्का गर्न ५०% अग्रिम ₹17566 doma75xx@oksbi मा पठाउनुहोस्। कोठा सकिँदैछ।",
+    "example_3": "जरुरी: Yumthang होमस्टे बुकिङ पक्का गर्न ५०% अग्रिम ₹7,014 sushma95xx@ibl मा पठाउनुहोस्। कोठा सकिँदैछ। छिटो गर्नुहोस्!"
+  },
+  {
+    "blinded_id": "NE_04",
+    "language_code": "ne",
+    "template_id": "LCOMP_ne_02",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Bishal, आज कक्षा छैन। 👍",
+    "example_2": "दाइ, आज कक्षा छैन। 🙂 🙂",
+    "example_3": "Sushma, आज कक्षा छैन। 🙂"
+  },
+  {
+    "blinded_id": "NE_05",
+    "language_code": "ne",
+    "template_id": "LCOMP_ne_01",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Pemba, भोलि 9:00 बजे फुर्सद छ? 👍",
+    "example_2": "Karma, भोलि 8:30 बजे फुर्सद छ? 🙂",
+    "example_3": "दाइ, भोलि 10:30 बजे फुर्सद छ? 🙂"
+  },
+  {
+    "blinded_id": "NE_06",
+    "language_code": "ne",
+    "template_id": "F282_ne_parcel_customs",
+    "intended_label": "fraud",
+    "category": "parcel_customs",
+    "example_1": "तपाईंको पार्सल भन्सारमा रोकिएको छ। क्लियरेन्स शुल्क ₹773 २४ घण्टाभित्र तिर्नुहोस्: sevensisters-help[.]top",
+    "example_2": "Dear Customer, तपाईंको पार्सल भन्सारमा रोकिएको छ। क्लियरेन्स शुल्क ₹5,720 २४ घण्टाभित्र तिर्नुहोस्: 212[.]1[.]204[.]26/bill",
+    "example_3": "तपाईंको पार्सल भन्सारमा रोकिएको छ।\nक्लियरेन्स शुल्क ₹6915 २४ घण्टाभित्र तिर्नुहोस्: hxxps://www[.]powerdeptsikindia[.]click/verify छिटो गर्नुहोस्!"
+  },
+  {
+    "blinded_id": "NE_07",
+    "language_code": "ne",
+    "template_id": "F188_ne_job_recruitment",
+    "intended_label": "fraud",
+    "category": "job_recruitment",
+    "example_1": "Dear Customer, घरमै बसेर दैनिक ₹4,000 कमाउनुहोस्! दर्ता शुल्क मात्र ₹99। WhatsApp +91-9XXXX-XX952",
+    "example_2": "प्रिय ग्राहक, घरमै बसेर दैनिक ₹2,300 कमाउनुहोस्! दर्ता शुल्क मात्र ₹1,000। WhatsApp +91 9XXXXXX319",
+    "example_3": "घरमै बसेर दैनिक ₹2000 कमाउनुहोस्! दर्ता शुल्क मात्र ₹99। WhatsApp 09XXXXXX534"
+  },
+  {
+    "blinded_id": "NE_08",
+    "language_code": "ne",
+    "template_id": "F185_ne_kyc_bank",
+    "intended_label": "fraud",
+    "category": "kyc_bank",
+    "example_1": "प्रिय ग्राहक, तपाईंको HDFC Bank खाता आज बन्द हुनेछ। KYC अपडेट गर्न यो लिङ्कमा क्लिक गर्नुहोस्: 82[.]59[.]157[.]224/kyc",
+    "example_2": "प्रिय ग्राहक, तपाईंको Axis Bank खाता आज बन्द हुनेछ। KYC अपडेट गर्न यो लिङ्कमा क्लिक गर्नुहोस्: 169[.]75[.]56[.]197/reward",
+    "example_3": "प्रिय ग्राहक, तपाईंको State Bank of Sikkim खाता आज बन्द हुनेछ। KYC अपडेट गर्न यो लिङ्कमा क्लिक गर्नुहोस्: cutt[.]ly/ZRqiJ7"
+  },
+  {
+    "blinded_id": "NE_09",
+    "language_code": "ne",
+    "template_id": "L204_ne_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "पानी धेरै परिरहेको छ, Ranipool मा जाम छ, ढिलो हुन्छ। ❤️",
+    "example_2": "पानी धेरै परिरहेको छ, Development Area मा जाम छ, ढिलो हुन्छ। 😅",
+    "example_3": "पानी धेरै परिरहेको छ, Ranipool मा जाम छ, ढिलो हुन्छ। 😂"
+  },
+  {
+    "blinded_id": "NE_10",
+    "language_code": "ne",
+    "template_id": "L117_ne_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "टिकटको ₹1,450 GPay गरिदिएँ, हेर्नुहोला।\n😂",
+    "example_2": "टिकटको ₹750 GPay गरिदिएँ, हेर्नुहोला। 👍",
+    "example_3": "टिकटको ₹1,850 GPay गरिदिएँ, हेर्नुहोला।"
+  },
+  {
+    "blinded_id": "NE_11",
+    "language_code": "ne",
+    "template_id": "F281_ne_digital_arrest",
+    "intended_label": "fraud",
+    "category": "digital_arrest",
+    "example_1": "[Caller]: म Mumbai Police (Andheri) बाट बोल्दैछु। तपाईंको आधारको सिम Jet Airways money laundering case मा प्रयोग भएको छ। [Receiver]: मैले केही गरेको छैन। [Caller]: तपाईं डिजिटल अरेस्टमा हुनुहुन्छ, भिडियो कल नकाट्नुहोस् र कसैलाई नभन्नुहोस्।",
+    "example_2": "[Caller]: म Narcotics Control Bureau बाट बोल्दैछु। तपाईंको आधारको सिम a human trafficking case मा प्रयोग भएको छ। [Receiver]: मैले केही गरेको छैन। [Caller]: तपाईं डिजिटल अरेस्टमा हुनुहुन्छ, भिडियो कल नकाट्नुहोस् र कसैलाई नभन्नुहोस्।",
+    "example_3": "[Caller]: म CBI बाट बोल्दैछु। तपाईंको आधारको सिम a ₹2 crore hawala case मा प्रयोग भएको छ। [Receiver]: मैले केही गरेको छैन। [Caller]: तपाईं डिजिटल अरेस्टमा हुनुहुन्छ, भिडियो कल नकाट्नुहोस् र कसैलाई नभन्नुहोस्।"
+  },
+  {
+    "blinded_id": "NE_12",
+    "language_code": "ne",
+    "template_id": "L118_ne_police_advisory",
+    "intended_label": "legit",
+    "category": "police_advisory",
+    "example_1": "सूचना: सिक्किम पुलिस: अपरिचितलाई OTP नदिनुहोस्। ठगी भएमा 1930 मा फोन गर्नुहोस्। ✅",
+    "example_2": "सिक्किम पुलिस: अपरिचितलाई OTP नदिनुहोस्।\nठगी भएमा 1930 मा फोन गर्नुहोस्।\n✅",
+    "example_3": "सिक्किम पुलिस: अपरिचितलाई OTP नदिनुहोस्। ठगी भएमा 1930 मा फोन गर्नुहोस्।"
+  },
+  {
+    "blinded_id": "NE_13",
+    "language_code": "ne",
+    "template_id": "L115_ne_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "आमा, म गान्तोक पुगें, राति फोन गर्छु। 😂",
+    "example_2": "आमा, म Rangpo पुगें, राति फोन गर्छु।\n!!",
+    "example_3": "आमा, म ग्याल्सिङ पुगें, राति फोन गर्छु। 😅"
+  },
+  {
+    "blinded_id": "NE_14",
+    "language_code": "ne",
+    "template_id": "F186_ne_utility_bill",
+    "intended_label": "fraud",
+    "category": "utility_bill",
+    "example_1": "तपाईंको बिजुली बिल अपडेट भएको छैन। आज राति ८:३० बजे लाइन काटिनेछ। तुरुन्तै 06XXXXXX363 मा सम्पर्क गर्नुहोस्।",
+    "example_2": "तपाईंको बिजुली बिल अपडेट भएको छैन। आज राति १०:३० बजे लाइन काटिनेछ। तुरुन्तै +91-8XXXX-XX208 मा सम्पर्क गर्नुहोस्। धन्यवाद।",
+    "example_3": "Dear Customer, तपाईंको बिजुली बिल अपडेट भएको छैन। आज राति 9:30 बजे लाइन काटिनेछ। तुरुन्तै +91 6XXXXXX822 मा सम्पर्क गर्नुहोस्। 🎁"
+  },
+  {
+    "blinded_id": "NE_15",
+    "language_code": "ne",
+    "template_id": "F191_ne_fake_online_seller",
+    "intended_label": "fraud",
+    "category": "fake_online_seller",
+    "example_1": "⚠️ सस्तो गिफ्ट कार्ड ४०% छुटमा! अग्रिम भुक्तानी गर्नुहोस्, १० मिनेटमा कोड पाउनुहोस्। DM @giftcard_ne बेवास्ता नगर्नुहोस्।",
+    "example_2": "प्रिय ग्राहक, सस्तो गिफ्ट कार्ड ४०% छुटमा! अग्रिम भुक्तानी गर्नुहोस्, १० मिनेटमा कोड पाउनुहोस्। DM @deals24x7",
+    "example_3": "जरुरी: सस्तो गिफ्ट कार्ड ४०% छुटमा! अग्रिम भुक्तानी गर्नुहोस्, १० मिनेटमा कोड पाउनुहोस्।\nDM @giftcard_ne"
+  },
+  {
+    "blinded_id": "NE_16",
+    "language_code": "ne",
+    "template_id": "LCOMP_ne_04",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "दशैं मा घर आउने हो? 👍",
+    "example_2": "Pemba, Saga Dawa मा घर आउने हो? 🙂",
+    "example_3": "Dechen, लोसुङ मा घर आउने हो?"
+  },
+  {
+    "blinded_id": "NE_17",
+    "language_code": "ne",
+    "template_id": "L205_ne_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "परीक्षा 01-09-2026 मा सारिएको छ।",
+    "example_2": "परीक्षा 23-11-2026 मा सारिएको छ।",
+    "example_3": "परीक्षा 26-11-2026 मा सारिएको छ।"
+  },
+  {
+    "blinded_id": "NE_18",
+    "language_code": "ne",
+    "template_id": "L116_ne_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "शुभ Losoong! सुख र समृद्धि होस्।",
+    "example_2": "शुभ Dashain! सुख र समृद्धि होस्। ❤️",
+    "example_3": "शुभ Losoong!!! सुख र समृद्धि होस्। !!!!!!"
+  },
+  {
+    "blinded_id": "NE_19",
+    "language_code": "ne",
+    "template_id": "LCOMP_ne_05",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "Pema, बस ढिला भयो, अलि ढिलो हुन्छ। 🙂",
+    "example_2": "दाइ, बस ढिला भयो, अलि ढिलो हुन्छ। 🙂 👍",
+    "example_3": "दाइ, बस ढिला भयो, अलि ढिलो हुन्छ।"
+  },
+  {
+    "blinded_id": "NE_20",
+    "language_code": "ne",
+    "template_id": "F190_ne_investment_trading",
+    "intended_label": "fraud",
+    "category": "investment_trading",
+    "example_1": "६० दिनमा पैसा दोब्बर! 100% नाफा पक्का। हाम्रो ग्रुपमा जोडिनुहोस् hxxps://t[.]ly/gCFOga",
+    "example_2": "६० दिनमा पैसा दोब्बर! 40% नाफा पक्का। हाम्रो ग्रुपमा जोडिनुहोस् hxxps://117[.]76[.]48[.]92/kyc",
+    "example_3": "६० दिनमा पैसा दोब्बर! 100% नाफा पक्का। हाम्रो ग्रुपमा जोडिनुहोस् delhivery-support[.]co[.]in"
+  },
+  {
+    "blinded_id": "NE_21",
+    "language_code": "ne",
+    "template_id": "L114_ne_personal_chat",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "भोलि बिहान 8:30 बजे मिटिङ छ। 😅",
+    "example_2": "भोलि बिहान 11:00 बजे मिटिङ छ। 👍",
+    "example_3": "भोलि बिहान ११:०० बजे मिटिङ छ। 🙂"
+  },
+  {
+    "blinded_id": "NE_22",
+    "language_code": "ne",
+    "template_id": "LCOMP_ne_03",
+    "intended_label": "legit",
+    "category": "personal_chat",
+    "example_1": "बेलुकीसम्म पाक्योङ पुग्छु। 👍",
+    "example_2": "आमा, बेलुकीसम्म Singtam पुग्छु। 🙂",
+    "example_3": "बेलुकीसम्म Pakyong पुग्छु। 🙂"
+  },
+  {
+    "blinded_id": "NE_23",
+    "language_code": "ne",
+    "template_id": "F189_ne_relative_emergency",
+    "intended_label": "fraud",
+    "category": "relative_emergency",
+    "example_1": "आमा, मेरो फोन बिग्रियो, यो नयाँ नम्बर हो। तुरुन्तै ₹77500 यो UPI मा पठाइदिनुस् karma68xx@ybl।",
+    "example_2": "आमा, मेरो फोन बिग्रियो, यो नयाँ नम्बर हो। तुरुन्तै ₹68000 यो UPI मा पठाइदिनुस् karma37xx@axl।",
+    "example_3": "आमा, मेरो फोन बिग्रियो, यो नयाँ नम्बर हो। तुरुन्तै ₹55,500 यो UPI मा पठाइदिनुस् pema38xx@ybl।"
+  },
+  {
+    "blinded_id": "NE_24",
+    "language_code": "ne",
+    "template_id": "L119_ne_bank_alert",
+    "intended_label": "legit",
+    "category": "bank_alert",
+    "example_1": "तपाईंको खाता XX8602 मा 04/10/26 मा ₹5,129 जम्मा भयो। -SSCB",
+    "example_2": "तपाईंको खाता XX8878 मा 15-11-2026 मा ₹27,547 जम्मा भयो। -SBS",
+    "example_3": "तपाईंको खाता XX4211 मा 10-10-2026 मा ₹4,235 जम्मा भयो। -SSCB"
+  }
+]
