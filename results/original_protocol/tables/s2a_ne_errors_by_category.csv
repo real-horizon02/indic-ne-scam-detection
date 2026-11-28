@@ -1,0 +1,14 @@
+category,label,error_count,total_in_cat,error_rate_pct
+bank_alert,legit,2425,2862,84.7309573724668
+digital_arrest,fraud,428,756,56.613756613756614
+fake_customer_care,fraud,75,675,11.11111111111111
+fake_online_seller,fraud,2024,2277,88.88888888888889
+investment_trading,fraud,170,765,22.22222222222222
+job_recruitment,fraud,53,477,11.11111111111111
+kyc_bank,fraud,173,864,20.02314814814815
+lottery_prize,fraud,52,468,11.11111111111111
+parcel_customs,fraud,47,423,11.11111111111111
+personal_chat,legit,1554,12951,11.999073430623119
+police_advisory,legit,31,279,11.11111111111111
+relative_emergency,fraud,52,468,11.11111111111111
+utility_bill,fraud,168,756,22.22222222222222

@@ -1,0 +1,201 @@
+language,type,rank,token,weight
+kha,positive (fraud),1,char__ <,0.2196768804362832
+kha,positive (fraud),2,char__> ,0.21471080975675522
+kha,positive (fraud),3,char__jong ,0.20632878621302816
+kha,positive (fraud),4,char__jong,0.20632878621302816
+kha,positive (fraud),5,char__jon,0.20632878621302816
+kha,positive (fraud),6,char__ jon,0.20632878621302816
+kha,positive (fraud),7,char__ jong,0.20632878621302816
+kha,positive (fraud),8,word__jong,0.20538108059783963
+kha,positive (fraud),9,char__jo,0.15607544816238741
+kha,positive (fraud),10,char__ jo,0.15607544816238741
+kha,positive (fraud),11,word__jong phi,0.15321212385146224
+kha,positive (fraud),12,char__nt,0.15083815712378723
+kha,positive (fraud),13,char__unt> ,0.143062793058445
+kha,positive (fraud),14,char__nt> ,0.143062793058445
+kha,positive (fraud),15,char__t> ,0.143062793058445
+kha,positive (fraud),16,char__ou,0.14011255446120574
+kha,positive (fraud),17,char__>. ,0.14010065955318707
+kha,positive (fraud),18,char__>.,0.14010065955318707
+kha,positive (fraud),19,char__ j,0.13832838183310547
+kha,positive (fraud),20,char__ <u,0.13620755282635336
+kha,negative (legit),1,char__la,-0.13312005993555354
+kha,negative (legit),2,char__ la,-0.10818304694862738
+kha,negative (legit),3,char__w ,-0.10724192319689324
+kha,negative (legit),4,char__ l,-0.09888326051580747
+kha,negative (legit),5,char__shi,-0.09495709926957904
+kha,negative (legit),6,char__ shi,-0.09495709926957904
+kha,negative (legit),7,word__la,-0.0927982320789274
+kha,negative (legit),8,char__ la ,-0.09069781520943207
+kha,negative (legit),9,char__ew ,-0.0835247783151103
+kha,negative (legit),10,char__la ,-0.08259055448119064
+kha,negative (legit),11,char__ste,-0.08202734270437492
+kha,negative (legit),12,char__ ia ,-0.08167127887359756
+kha,negative (legit),13,char__ ia,-0.08167127887359756
+kha,negative (legit),14,char__ sh,-0.08127086723133994
+kha,negative (legit),15,char__sh,-0.08127086723133994
+kha,negative (legit),16,char__ia,-0.08000859836158873
+kha,negative (legit),17,char__uk,-0.07709710864923278
+kha,negative (legit),18,word__ia,-0.07703839258799272
+kha,negative (legit),19,char__ia ,-0.07537612959514377
+kha,negative (legit),20,char__am ,-0.07392597831138323
+lus,positive (fraud),1,char__ <,0.2319092268807023
+lus,positive (fraud),2,char__t ,0.2048803336754466
+lus,positive (fraud),3,char__> ,0.1974622188468542
+lus,positive (fraud),4,char__ rawh,0.19329809302327333
+lus,positive (fraud),5,char__rawh,0.19329809302327333
+lus,positive (fraud),6,char__ raw,0.18794900864358674
+lus,positive (fraud),7,char__raw,0.18794900864358674
+lus,positive (fraud),8,char__un,0.18270277243677074
+lus,positive (fraud),9,char__ r,0.18020370456755616
+lus,positive (fraud),10,word__ni,0.1769803458122682
+lus,positive (fraud),11,char__ou,0.1671364645226355
+lus,positive (fraud),12,char__nt,0.16564372454938053
+lus,positive (fraud),13,char__e ,0.15432663605775068
+lus,positive (fraud),14,char__ ra,0.1531845301600101
+lus,positive (fraud),15,char__ <u,0.1526999192372229
+lus,positive (fraud),16,char__<u,0.1526999192372229
+lus,positive (fraud),17,char__up,0.14039460565362286
+lus,positive (fraud),18,char__ra,0.13888072179892766
+lus,positive (fraud),19,char__wh,0.1374169002416704
+lus,positive (fraud),20,char__er,0.1359114650028767
+lus,negative (legit),1,char__m ,-0.11987480350846244
+lus,negative (legit),2,char__am ,-0.10036447369663688
+lus,negative (legit),3,char__ an,-0.09933743527409553
+lus,negative (legit),4,char__la,-0.09206820864857033
+lus,negative (legit),5,char__wm,-0.08393815871184485
+lus,negative (legit),6,char__wm ,-0.08393815871184485
+lus,negative (legit),7,char__s ,-0.08315131067083936
+lus,negative (legit),8,char__awm,-0.08173748170748221
+lus,negative (legit),9,char__awm ,-0.08173748170748221
+lus,negative (legit),10,char__ e,-0.08134534426896059
+lus,negative (legit),11,char__as,-0.07483756712072909
+lus,negative (legit),12,char__ z,-0.07390551838051007
+lus,negative (legit),13,char__ai,-0.07257578821116502
+lus,negative (legit),14,char__na,-0.07196970669481297
+lus,negative (legit),15,char__ma,-0.06978273970983528
+lus,negative (legit),16,char__len,-0.06926444864772169
+lus,negative (legit),17,char__saw,-0.0665830867216981
+lus,negative (legit),18,word__an,-0.06595975005869521
+lus,negative (legit),19,char__lice:,-0.06428376238269003
+lus,negative (legit),20,word__em,-0.06390907114834948
+mni_rom,positive (fraud),1,char__ <,0.24587010722315156
+mni_rom,positive (fraud),2,char__> ,0.19543505665732236
+mni_rom,positive (fraud),3,char__ a,0.17503279296692892
+mni_rom,positive (fraud),4,char__ <u,0.16490411735914623
+mni_rom,positive (fraud),5,char__<u,0.16490411735914623
+mni_rom,positive (fraud),6,char__hak,0.15469744895310314
+mni_rom,positive (fraud),7,char__jo,0.15075461819199598
+mni_rom,positive (fraud),8,char__nah,0.15066135199794226
+mni_rom,positive (fraud),9,char__ nah,0.15066135199794226
+mni_rom,positive (fraud),10,char__up,0.14710426845367475
+mni_rom,positive (fraud),11,char__er,0.1404883660996008
+mni_rom,positive (fraud),12,char__nt,0.13917144135136028
+mni_rom,positive (fraud),13,char__aha,0.12964252492324818
+mni_rom,positive (fraud),14,char__naha,0.12778286649249015
+mni_rom,positive (fraud),15,char__ naha,0.12778286649249015
+mni_rom,positive (fraud),16,char__ahak,0.1255994372799441
+mni_rom,positive (fraud),17,char__e ,0.1246677897972361
+mni_rom,positive (fraud),18,char__nahak,0.123739778849186
+mni_rom,positive (fraud),19,char__one,0.12298842302853667
+mni_rom,positive (fraud),20,char__pho,0.12163727019759053
+mni_rom,negative (legit),1,char__ le,-0.09826915408742501
+mni_rom,negative (legit),2,char__ h,-0.0944262647081604
+mni_rom,negative (legit),3,char__am ,-0.0930074413820564
+mni_rom,negative (legit),4,char__our,-0.09176813444408843
+mni_rom,negative (legit),5,char__ lei,-0.09123671832705044
+mni_rom,negative (legit),6,char__lei,-0.09123671832705044
+mni_rom,negative (legit),7,char__m ,-0.08952291241192913
+mni_rom,negative (legit),8,char__ure,-0.08250471945671084
+mni_rom,negative (legit),9,char__ja,-0.07227582843567425
+mni_rom,negative (legit),10,char__rak,-0.07200387443032248
+mni_rom,negative (legit),11,char__urak,-0.07200387443032248
+mni_rom,negative (legit),12,char__nun,-0.07091349636794343
+mni_rom,negative (legit),13,char__ nun,-0.07091349636794343
+mni_rom,negative (legit),14,char__eir,-0.0700547983391224
+mni_rom,negative (legit),15,char__leir,-0.06936208733401586
+mni_rom,negative (legit),16,char__ leir,-0.06936208733401586
+mni_rom,negative (legit),17,word__toure,-0.06813032246503817
+mni_rom,negative (legit),18,word__exam,-0.06813032246503817
+mni_rom,negative (legit),19,char__nu. ,-0.06720613376108968
+mni_rom,negative (legit),20,char__nu.,-0.06720613376108968
+nag,positive (fraud),1,char__ <,0.31971385793324475
+nag,positive (fraud),2,char__ l,0.206338087484158
+nag,positive (fraud),3,char__> ,0.18145217660652993
+nag,positive (fraud),4,char__<u,0.1732067133895605
+nag,positive (fraud),5,char__ <u,0.1732067133895605
+nag,positive (fraud),6,char__ ap,0.1710177995619474
+nag,positive (fraud),7,char__ap,0.1601197173879379
+nag,positive (fraud),8,char__lag,0.158001157653218
+nag,positive (fraud),9,char__nt,0.1543973197318887
+nag,positive (fraud),10,char__un,0.14926511160133804
+nag,positive (fraud),11,char__<ph,0.1467893870194279
+nag,positive (fraud),12,char__<pho,0.1467893870194279
+nag,positive (fraud),13,char__ <ph,0.1467893870194279
+nag,positive (fraud),14,char__ <pho,0.1467893870194279
+nag,positive (fraud),15,char__ne>,0.1467893870194279
+nag,positive (fraud),16,char__one>,0.1467893870194279
+nag,positive (fraud),17,char__e>,0.1467893870194279
+nag,positive (fraud),18,char__<p,0.1467893870194279
+nag,positive (fraud),19,char__ <p,0.1467893870194279
+nag,positive (fraud),20,char__hone>,0.1467893870194279
+nag,negative (legit),1,"char__ise, ",-0.1249764050122975
+nag,negative (legit),2,"char__ise,",-0.1249764050122975
+nag,negative (legit),3,word__ma,-0.10066709220907825
+nag,negative (legit),4,char__ ma,-0.10052460048672258
+nag,negative (legit),5,"char__, ",-0.09349171973176738
+nag,negative (legit),6,char__ma,-0.08763150626068593
+nag,negative (legit),7,char__hi,-0.08721640046558371
+nag,negative (legit),8,"char__a,",-0.07624719075164166
+nag,negative (legit),9,"char__a, ",-0.07624719075164166
+nag,negative (legit),10,char__am ,-0.07193417196234171
+nag,negative (legit),11,"char__e, ",-0.06813932707796211
+nag,negative (legit),12,"char__e,",-0.06813932707796211
+nag,negative (legit),13,char__s ,-0.06745158245468272
+nag,negative (legit),14,char__dis,-0.06715207132757196
+nag,negative (legit),15,char__ dise,-0.06715207132757196
+nag,negative (legit),16,char__ dis,-0.06715207132757196
+nag,negative (legit),17,char__dise,-0.06715207132757196
+nag,negative (legit),18,"char__dise,",-0.06715207132757195
+nag,negative (legit),19,char__ ma ,-0.0645409827649998
+nag,negative (legit),20,"char__aise,",-0.0645409827649998
+ne,positive (fraud),1,char__ <,0.22735805707287346
+ne,positive (fraud),2,char__नु,0.16624683503913218
+ne,positive (fraud),3,char__<u,0.15625241120405198
+ne,positive (fraud),4,char__ <u,0.15625241120405198
+ne,positive (fraud),5,char__ुह,0.1460357571742227
+ne,positive (fraud),6,char__नुह,0.1460357571742227
+ne,positive (fraud),7,char__ुहोस्,0.1456686874742915
+ne,positive (fraud),8,char__नुहोस,0.1456686874742915
+ne,positive (fraud),9,char__ुहोस,0.1456686874742915
+ne,positive (fraud),10,char__ुहो,0.14295044689072153
+ne,positive (fraud),11,char__नुहो,0.14295044689072153
+ne,positive (fraud),12,char__स्,0.1345468671713509
+ne,positive (fraud),13,char__्र,0.13317088259317778
+ne,positive (fraud),14,char__का,0.12661145196866727
+ne,positive (fraud),15,char__ोस्,0.12583910279022353
+ne,positive (fraud),16,char__होस्,0.12583910279022353
+ne,positive (fraud),17,char__्क,0.12165151457958634
+ne,positive (fraud),18,word__उन,0.1160360476268702
+ne,positive (fraud),19,char__्न,0.11529296409444652
+ne,positive (fraud),20,char__उनु,0.11136068077717352
+ne,negative (legit),1,char__ मा ,-0.08423040533569287
+ne,negative (legit),2,char__ मा,-0.07331279447432101
+ne,negative (legit),3,char__्म,-0.06616926369733635
+ne,negative (legit),4,char__म्म,-0.06616926369733635
+ne,negative (legit),5,char__ि ,-0.06457393307717395
+ne,negative (legit),6,char__ भय,-0.057035285022846265
+ne,negative (legit),7,char__ भयो,-0.057035285022846265
+ne,negative (legit),8,char__ पु,-0.05526346792288424
+ne,negative (legit),9,char__पु,-0.05526346792288424
+ne,negative (legit),10,char__ म,-0.0532747841612655
+ne,negative (legit),11,char__? ,-0.05299410813241136
+ne,negative (legit),12,word__xx,-0.05186973694593517
+ne,negative (legit),13,word__xx acct,-0.05186973694593517
+ne,negative (legit),14,word__acct,-0.05186973694593517
+ne,negative (legit),15,word__amount जम,-0.05186973694593517
+ne,negative (legit),16,word__जम,-0.05186973694593517
+ne,negative (legit),17,word__जम भय,-0.05186973694593517
+ne,negative (legit),18,word__तप xx,-0.05186973694593517
+ne,negative (legit),19,char__ct>,-0.05173326052849081
+ne,negative (legit),20,char__xx,-0.05173326052849081

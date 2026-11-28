@@ -1,0 +1,15 @@
+% S8 Inference Efficiency Table (RTX 5090)
+\begin{tabular}{rrrrlr}
+\toprule
+   batch\_size &   msg\_per\_sec &   ms\_per\_msg &   peak\_vram\_mb & model      &   num\_params\_or\_features \\
+\midrule
+            1 &       1485.17 &         0.67 &           0.00 & lr         &                    15597 \\
+          256 &      15162.23 &         0.07 &           0.00 & lr         &                    15597 \\
+            1 &        560.07 &         1.79 &           0.00 & tfidf\_xgb  &                    15597 \\
+          256 &       8733.61 &         0.11 &           0.00 & tfidf\_xgb  &                    15597 \\
+            1 &        306.53 &         3.26 &           0.00 & format\_xgb &                       18 \\
+          256 &      24278.55 &         0.04 &           0.00 & format\_xgb &                       18 \\
+            1 &        982.57 &         1.02 &          66.40 & char\_cnn   &                   209090 \\
+          256 &      41538.99 &         0.02 &         274.60 & char\_cnn   &                   209090 \\
+\bottomrule
+\end{tabular}

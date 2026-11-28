@@ -1,0 +1,22 @@
+% S2 LOLO Transfer: S2a (seen scam archetypes) vs S2b (unseen held-out scam families)
+\begin{tabular}{llrrr}
+\toprule
+ held\_out   & model     &   S2a\_Macro\_F1 &   S2b\_Macro\_F1 &   Scam\_Drop \\
+\midrule
+ kha        & cnn       &         0.9956 &         0.8497 &      0.1459 \\
+ kha        & lr        &         0.9399 &         0.7837 &      0.1562 \\
+ kha        & tfidf\_xgb &         0.8258 &         0.7969 &      0.0289 \\
+ lus        & cnn       &         0.9164 &         0.8703 &      0.0461 \\
+ lus        & lr        &         0.9061 &         0.7977 &      0.1084 \\
+ lus        & tfidf\_xgb &         0.8538 &         0.7572 &      0.0966 \\
+ mni\_rom    & cnn       &         0.9926 &         0.9305 &      0.0621 \\
+ mni\_rom    & lr        &         0.9951 &         0.8282 &      0.1669 \\
+ mni\_rom    & tfidf\_xgb &         0.5986 &         0.8309 &     -0.2324 \\
+ nag        & cnn       &         0.9888 &         0.9664 &      0.0224 \\
+ nag        & lr        &         1.0000 &         0.8838 &      0.1162 \\
+ nag        & tfidf\_xgb &         0.4177 &         0.4707 &     -0.0530 \\
+ ne         & cnn       &         0.7430 &         0.7933 &     -0.0503 \\
+ ne         & lr        &         0.7458 &         0.7730 &     -0.0272 \\
+ ne         & tfidf\_xgb &         0.4094 &         0.6968 &     -0.2874 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,74 @@
+\begin{table}
+\caption{Leave-one-fraud-category-out results. Mean \pm SD over 5 legit partitions.}
+\label{tab:lofc}
+\begin{tabular}{llrrrrrr}
+\toprule
+category & model & recall_mean & recall_std & fpr_mean & fpr_std & macro_f1_mean & macro_f1_std \\
+\midrule
+digital_arrest & format_xgb & 0.161 & 0.040 & 0.041 & 0.079 & 0.573 & 0.060 \\
+digital_arrest & lr & 0.048 & 0.054 & 0.057 & 0.075 & 0.470 & 0.022 \\
+digital_arrest & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.453 & 0.005 \\
+digital_arrest & tfidf_xgb & 0.845 & 0.184 & 0.452 & 0.372 & 0.547 & 0.254 \\
+fake_customer_care & format_xgb & 1.000 & 0.000 & 0.026 & 0.045 & 0.919 & 0.131 \\
+fake_customer_care & lr & 1.000 & 0.000 & 0.039 & 0.080 & 0.905 & 0.169 \\
+fake_customer_care & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.489 & 0.001 \\
+fake_customer_care & tfidf_xgb & 0.840 & 0.358 & 0.604 & 0.224 & 0.324 & 0.145 \\
+fake_online_seller & format_xgb & 0.000 & 0.000 & 0.041 & 0.079 & 0.453 & 0.021 \\
+fake_online_seller & lr & 0.005 & 0.011 & 0.043 & 0.079 & 0.457 & 0.024 \\
+fake_online_seller & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.464 & 0.004 \\
+fake_online_seller & tfidf_xgb & 0.000 & 0.000 & 0.220 & 0.143 & 0.400 & 0.042 \\
+impersonation_official & format_xgb & 1.000 & 0.000 & 0.041 & 0.079 & 0.922 & 0.141 \\
+impersonation_official & lr & 0.162 & 0.154 & 0.038 & 0.079 & 0.587 & 0.122 \\
+impersonation_official & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.481 & 0.002 \\
+impersonation_official & tfidf_xgb & 0.209 & 0.442 & 0.082 & 0.173 & 0.498 & 0.019 \\
+investment_trading & format_xgb & 0.632 & 0.076 & 0.036 & 0.081 & 0.832 & 0.111 \\
+investment_trading & lr & 0.998 & 0.002 & 0.042 & 0.079 & 0.950 & 0.090 \\
+investment_trading & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.451 & 0.006 \\
+investment_trading & tfidf_xgb & 0.895 & 0.217 & 0.223 & 0.131 & 0.738 & 0.104 \\
+job_recruitment & format_xgb & 1.000 & 0.000 & 0.024 & 0.041 & 0.973 & 0.045 \\
+job_recruitment & lr & 1.000 & 0.000 & 0.050 & 0.079 & 0.946 & 0.081 \\
+job_recruitment & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.442 & 0.007 \\
+job_recruitment & tfidf_xgb & 0.739 & 0.228 & 0.410 & 0.191 & 0.573 & 0.092 \\
+kyc_bank & format_xgb & 1.000 & 0.000 & 0.022 & 0.049 & 0.982 & 0.040 \\
+kyc_bank & lr & 0.995 & 0.004 & 0.055 & 0.070 & 0.953 & 0.056 \\
+kyc_bank & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.414 & 0.009 \\
+kyc_bank & tfidf_xgb & 0.943 & 0.053 & 0.381 & 0.166 & 0.707 & 0.102 \\
+loan_app & format_xgb & 1.000 & 0.000 & 0.041 & 0.079 & 0.913 & 0.155 \\
+loan_app & lr & 1.000 & 0.000 & 0.040 & 0.080 & 0.913 & 0.154 \\
+loan_app & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.485 & 0.002 \\
+loan_app & tfidf_xgb & 0.800 & 0.425 & 0.448 & 0.285 & 0.428 & 0.192 \\
+lottery_prize & format_xgb & 1.000 & 0.000 & 0.041 & 0.079 & 0.956 & 0.085 \\
+lottery_prize & lr & 1.000 & 0.000 & 0.036 & 0.080 & 0.961 & 0.086 \\
+lottery_prize & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.446 & 0.006 \\
+lottery_prize & tfidf_xgb & 0.978 & 0.049 & 0.242 & 0.204 & 0.773 & 0.165 \\
+marketplace_army & format_xgb & 0.748 & 0.000 & 0.041 & 0.079 & 0.869 & 0.054 \\
+marketplace_army & lr & 0.096 & 0.069 & 0.037 & 0.075 & 0.479 & 0.070 \\
+marketplace_army & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.397 & 0.010 \\
+marketplace_army & tfidf_xgb & 0.908 & 0.093 & 0.390 & 0.144 & 0.703 & 0.091 \\
+parcel_customs & format_xgb & 1.000 & 0.000 & 0.026 & 0.046 & 0.899 & 0.158 \\
+parcel_customs & lr & 1.000 & 0.000 & 0.035 & 0.076 & 0.905 & 0.187 \\
+parcel_customs & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.493 & 0.001 \\
+parcel_customs & tfidf_xgb & 0.800 & 0.447 & 0.440 & 0.302 & 0.469 & 0.310 \\
+ponzi_crypto & format_xgb & 1.000 & 0.000 & 0.041 & 0.079 & 0.918 & 0.147 \\
+ponzi_crypto & lr & 1.000 & 0.000 & 0.040 & 0.080 & 0.918 & 0.147 \\
+ponzi_crypto & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.483 & 0.002 \\
+ponzi_crypto & tfidf_xgb & 0.454 & 0.468 & 0.389 & 0.251 & 0.450 & 0.203 \\
+relative_emergency & format_xgb & 1.000 & 0.000 & 0.041 & 0.079 & 0.959 & 0.079 \\
+relative_emergency & lr & 1.000 & 0.000 & 0.036 & 0.076 & 0.964 & 0.076 \\
+relative_emergency & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.439 & 0.007 \\
+relative_emergency & tfidf_xgb & 0.951 & 0.045 & 0.464 & 0.316 & 0.615 & 0.233 \\
+sim_upgrade & format_xgb & 1.000 & 0.000 & 0.037 & 0.071 & 0.918 & 0.143 \\
+sim_upgrade & lr & 1.000 & 0.000 & 0.049 & 0.079 & 0.889 & 0.160 \\
+sim_upgrade & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.484 & 0.002 \\
+sim_upgrade & tfidf_xgb & 0.966 & 0.046 & 0.479 & 0.190 & 0.453 & 0.136 \\
+upi_wrong_transfer & format_xgb & 1.000 & 0.000 & 0.041 & 0.079 & 0.948 & 0.099 \\
+upi_wrong_transfer & lr & 1.000 & 0.000 & 0.038 & 0.080 & 0.952 & 0.100 \\
+upi_wrong_transfer & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.459 & 0.005 \\
+upi_wrong_transfer & tfidf_xgb & 0.812 & 0.155 & 0.587 & 0.357 & 0.437 & 0.245 \\
+utility_bill & format_xgb & 0.963 & 0.002 & 0.016 & 0.025 & 0.973 & 0.023 \\
+utility_bill & lr & 0.833 & 0.054 & 0.041 & 0.079 & 0.903 & 0.054 \\
+utility_bill & majority & 0.000 & 0.000 & 0.000 & 0.000 & 0.424 & 0.008 \\
+utility_bill & tfidf_xgb & 0.929 & 0.072 & 0.403 & 0.360 & 0.661 & 0.257 \\
+\bottomrule
+\end{tabular}
+\end{table}

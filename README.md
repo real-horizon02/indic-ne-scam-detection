@@ -33,7 +33,10 @@ This repository contains the dataset, code, experimental pipelines, diagnostic a
 ├── notebooks/
 │   └── 5lang_study.ipynb                        # End-to-end interactive exploration notebook
 ├── results/
-│   ├── preds/                                   # Out-of-fold prediction files across all experiments
+│   ├── original_protocol/                       # Results reported in the research paper (5 folds x 3 repeats x 3 seeds, 45 runs)
+│   │   ├── tables/                              # Metric summaries, benchmark tables, and LaTeX tables (S0-S8)
+│   │   └── preds/                               # Full out-of-fold predictions (S0, S1, S2a, S2b, LOFC)
+│   ├── preds/                                   # Out-of-fold prediction files
 │   ├── tables/                                  # Metric summaries, bootstrap CIs, and benchmark tables
 │   ├── diagnostics/                             # Split validation, audit summaries, and LaBSE embeddings
 │   └── s9_real_world/                           # Real-world test predictions, FPRs, and data reports
@@ -154,6 +157,13 @@ To assess model vulnerability to false alarms in practical deployments, Experime
 - **High Specificity Models:** The Character-level CNN (`Char-CNN`) and Regularised Linear Model (`TF-IDF + LR`) generalize robustly to real-world legitimate text, achieving low pooled false-positive rates of **1.66% $\pm$ 1.17%** (95% cluster CI: [1.24%, 2.14%]) and **1.67% $\pm$ 1.43%** (95% cluster CI: [1.19%, 2.20%]) at the fixed 0.5 decision threshold.
 - **Shortcut Failure:** Surface formatting models (`Format-XGB`) collapse on real text (FPR **38.75% $\pm$ 21.35%**), demonstrating that real-world sentences are substantially longer (median 80–143 chars vs. 32–49 in synthetic chat) and carry normal punctuation that shallow models confuse with scam formatting.
 - **Quoted Incident Case Study:** Of 4 fraud passages quoted as messages or examples (`REAL_NE_001`–`003`, `005`), flagged: CNN 1, LR 3, Format-XGB 2, TF-IDF XGB 2. Of 5 partial or generic fraud passages (`004`, `006`–`009`): CNN 2, LR 2, Format-XGB 1, TF-IDF XGB 0. Of 10 advisories (`010`–`019`): CNN 0, LR 1, Format-XGB 9, TF-IDF XGB 7. The sample set is too small to estimate recall, and models cannot be claimed to reliably detect real scams or preserve advisories across all architectures.
+
+---
+
+## Paper Results Protocol vs. Supplementary Analyses
+
+- **Reported Paper Results (`results/original_protocol/`):** The empirical results reported in the research paper (including Table 3 benchmark figures: Char-CNN Macro-F1 0.898, Format-XGB 0.893, LR 0.841, TF-IDF XGB 0.676; and S4 police advisory false alarms: CNN 314, LR 852, Format-XGB 1,788, TF-IDF XGB 5,148 of 8,829) follow the original experimental protocol: **5 grouped folds $\times$ 3 repeats $\times$ 3 seeds (45 runs per model)**. All corresponding metrics, summary tables, LaTeX tables, and out-of-fold prediction CSVs are preserved under `results/original_protocol/`.
+- **Supplementary Analysis (`results/tables/s1_v2_*`):** Files marked `_v2` (e.g. `s1_v2_all_runs.csv`, `s1_v2_summary.csv`, evaluating 50 folds) represent an extended exploratory sensitivity analysis across finer-grained partitionings, and are **not reported in the published paper**.
 
 ---
 
