@@ -110,6 +110,13 @@ python scripts/s8_efficiency.py
 # 12. Generate all publication figures and summary tables
 python scripts/generate_figures.py
 python scripts/generate_paper_outputs.py
+
+# 12. Experiment S9: Real-world legitimate out-of-domain evaluation & quoted cases
+python scripts/s9_prepare_real.py
+python scripts/s9_real_world.py
+python scripts/generate_s9_figures.py
+```
+
 ---
 ## Evaluation Integrity Protocols
 The benchmarking pipelines adhere to non-negotiable scientific integrity protocols:
@@ -133,3 +140,4 @@ publisher = {GitHub},
 howpublished = {\\url{https://github.com/real-horizon02/indic-ne-scam-detection-}},
 note      = {Version 1.0.0, Department of Cyber Security and Digital Forensics, National Forensic Sciences University, Tripura Campus, India}
 }
+```

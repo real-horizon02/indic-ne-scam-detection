@@ -26,3 +26,4 @@
 ## Evaluation Protocol
 - **Partitioning**: Disjoint template families partitioned via union-find to prevent evaluation leakage between train and test splits.
 - **Threshold**: Standard fixed decision boundary at 0.5.
+

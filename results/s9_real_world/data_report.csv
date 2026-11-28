@@ -1,0 +1,6 @@
+language,language_code,corpus_name,real_rows,clusters,synth_legit_rows,exact_overlap_removed,sim_ge_085_count,max_sim_to_synth,real_median_len_chars,synth_median_len_chars,real_placeholder_share_pct,synth_placeholder_share_pct,script
+Khasi,kha,Khasi,500,136,1189,0,0,0.4201,143.0,49.0,0.2,2.94,Latin
+Mizo,lus,Mizo,500,20,2158,0,0,0.4295,80.0,45.0,0.2,0.0,Latin
+Romanised Meiteilon,mni_rom,Meiteilon/Manipuri (romanised),500,25,1459,0,0,0.2674,128.0,43.0,0.2,4.59,Latin
+Nagamese,nag,Nagamese (creole),500,113,2076,0,0,0.3388,110.0,39.5,1.8,2.84,Latin
+Nepali,ne,Nepali (Sikkim),500,101,1788,0,0,0.18,105.0,32.0,0.0,18.51,Devanagari

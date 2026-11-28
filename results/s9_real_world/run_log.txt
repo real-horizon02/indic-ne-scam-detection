@@ -1,0 +1,63 @@
+======================================================================
+S9 EVALUATION: REAL-WORLD LEGITIMATE TEXT & QUOTED CASES
+======================================================================
+Platform: Windows-10-10.0.26200-SP0 | Python: 3.11.15 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:12:15) [MSC v.1942 64 bit (AMD64)]
+PyTorch: 2.12.0.dev20260408+cu128 | CUDA Available: True (NVIDIA GeForce RTX 5090)
+Seeds: [42, 43, 44] | Repeats: 3 | Folds: 5
+Loaded synthetic corpus: 13843 rows
+Loaded processed real legitimate dataset: 2500 rows across 395 clusters
+Loaded processed quoted cases: 19 cases
+
+==================================================
+Evaluating Model: MAJORITY (Majority)
+==================================================
+Completed 45 runs for majority in 1.27s
+
+==================================================
+Evaluating Model: FORMAT_XGB (Format-XGB)
+==================================================
+Completed 45 runs for format_xgb in 36.17s
+
+==================================================
+Evaluating Model: LR (TF-IDF + LR)
+==================================================
+Completed 45 runs for lr in 142.83s
+
+==================================================
+Evaluating Model: TFIDF_XGB (TF-IDF + XGB)
+==================================================
+Completed 45 runs for tfidf_xgb in 101.40s
+
+==================================================
+Evaluating Model: CHAR_CNN (Char-CNN)
+==================================================
+Completed 45 runs for char_cnn in 158.63s
+
+Verification check passed: Maximum S1 held-out Macro-F1 reproduction difference = 0.001123 (threshold <= 0.005)
+
+Saving predictions.csv ...
+Saved 562500 real-world prediction rows to d:\NEFS\results\s9_real_world\predictions.csv
+
+Computing False Positive Rates (FPR) with cluster-bootstrap 95% CIs ...
+Saved FPR metrics to d:\NEFS\results\s9_real_world\fpr_by_model_language.csv
+
+Compiling synthetic vs. real comparison ...
+Saved synthetic vs. real comparison to d:\NEFS\results\s9_real_world\synthetic_vs_real.csv
+
+Compiling quoted cases case study predictions ...
+Saved quoted cases predictions to d:\NEFS\results\s9_real_world\quoted_cases_predictions.csv
+Best two models by lowest real false alarm rate: ['char_cnn', 'lr'] (FPRs: 0.0166, 0.0167)
+Saved 200 flagged examples to d:\NEFS\results\s9_real_world\flagged_examples.csv
+
+Analyzing feature contrast for best model (flagged vs unflagged) ...
+Feature contrast for char_cnn:
+  length               -> Flagged mean: 128.44 (med 136.0) | Unflagged mean: 116.18 (med 112.0)
+  digits               -> Flagged mean: 1.61 (med 0.0) | Unflagged mean: 1.07 (med 0.0)
+  punctuation          -> Flagged mean: 4.06 (med 4.0) | Unflagged mean: 1.40 (med 1.0)
+  placeholders         -> Flagged mean: 0.83 (med 1.0) | Unflagged mean: 0.00 (med 0.0)
+  latin_english_words  -> Flagged mean: 19.50 (med 20.5) | Unflagged mean: 14.65 (med 14.0)
+
+Generating publication figure figures/s9_real_false_alarms.png ...
+Saved figure to d:\NEFS\figures\s9_real_false_alarms.png
+
+Total Experiment S9 execution time: 443.93 seconds (7.40 minutes)

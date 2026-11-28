@@ -16,6 +16,28 @@ def load_raw() -> pd.DataFrame:
     return df
 
 
+# ── Normalization regexes matching project standard ────────────────────────
+RE_URL = re.compile(r"(?i)\b(?:https?://|www\.)\S+|\b[a-z0-9-]+\.(?:com|in|ly|co|net|org|info|xyz|me|io|gl)(?:/\S*)?")
+RE_PHONE = re.compile(r"(?<!\d)(?:\+?91[\s-]?)?(?:0\d{2,4}[\s-]?)?\d[\d\s-]{8,12}\d(?!\d)")
+RE_EMAIL = re.compile(r"\b[\w.+-]+@[\w-]+\.[\w.]+\b")
+RE_UPI   = re.compile(r"\b[\w.-]{2,}@[a-zA-Z]{2,}\b")
+RE_AMOUNT = re.compile(r"(?i)(?:rs\.?|inr|₹)\s*\d+(?:,\d+)*(?:\.\d+)?|\b\d+(?:,\d+)*(?:\.\d+)?\s*(?:rupees?|inr|rs\.?|lakh|crore)")
+RE_OTP = re.compile(r"(?i)\b\d{4,6}\b(?=.*(?:otp|pin|code|verification))")
+
+def project_normalize(text: str) -> str:
+    """Normalize text and insert placeholders according to project standard."""
+    if not isinstance(text, str):
+        return ""
+    t = unicodedata.normalize("NFC", text)
+    t = RE_EMAIL.sub("<EMAIL>", t)
+    t = RE_UPI.sub("<UPI_ID>", t)
+    t = RE_URL.sub("<URL>", t)
+    t = RE_PHONE.sub(lambda m: "<PHONE>" if len(re.sub(r"\D", "", m.group())) >= 10 else m.group(), t)
+    t = RE_AMOUNT.sub("<AMOUNT>", t)
+    t = re.sub(r"\s+", " ", t).strip()
+    return t
+
+
 def canonical(text: str) -> str:
     """NFC, lowercase, whitespace-collapsed."""
     if not isinstance(text, str):

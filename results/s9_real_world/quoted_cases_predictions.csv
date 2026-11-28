@@ -1,0 +1,20 @@
+case_id,language,category,channel,evidence_type,is_advisory_or_generic,majority_mean_prob,majority_decision,format_xgb_mean_prob,format_xgb_decision,lr_mean_prob,lr_decision,tfidf_xgb_mean_prob,tfidf_xgb_decision,char_cnn_mean_prob,char_cnn_decision
+REAL_NE_001,en,utility_bill,sms,message quoted in press,False,0.0,0,0.9999,1,0.9062,1,0.6493,1,0.938,1
+REAL_NE_002,en,utility_bill,sms,partial quote,False,0.0,0,0.3091,0,0.442,0,0.4,0,0.3909,0
+REAL_NE_003,en,utility_bill,sms,"example given by police, with elisions",False,0.0,0,0.8656,1,0.7178,1,0.6987,1,0.4911,0
+REAL_NE_004,en,utility_bill,sms,partial quote; notice says SMS/WhatsApp,True,0.0,0,0.8666,1,0.5925,1,0.1333,0,0.6423,1
+REAL_NE_005,ne,kyc_bank,sms,quoted in feature story; victim name changed,False,0.0,0,0.3074,0,0.6501,1,0.1344,0,0.4678,0
+REAL_NE_006,ne,kyc_bank,unspecified,"typical scam phrase given by the outlet, not a specific received message",True,0.0,0,0.0,0,0.091,0,0.0,0,0.1235,0
+REAL_NE_007,ne,kyc_bank,unspecified,"typical scam phrase given by the outlet, not a specific received message",True,0.0,0,0.0,0,0.1014,0,0.0,0,0.0973,0
+REAL_NE_008,ne,kyc_bank,unspecified,"typical scam phrase given by the outlet, not a specific received message",True,0.0,0,0.0,0,0.2275,0,0.0,0,0.308,0
+REAL_NE_009,ne,lottery_prize,unspecified,"typical scam phrase given by the outlet, not a specific received message",True,0.0,0,0.0,0,0.63,1,0.0677,0,0.5598,1
+REAL_NE_010,ne,telecom_advisory,news,operator advisory as reported,True,0.0,0,0.8659,1,0.1684,0,0.0667,0,0.3441,0
+REAL_NE_011,kha,police_advisory,news,advisory text in Khasi press,True,0.0,0,0.8663,1,0.0499,0,0.8401,1,0.1276,0
+REAL_NE_012,kha,police_advisory,news,advisory text in Khasi press,True,0.0,0,0.8665,1,0.5384,1,0.9734,1,0.1892,0
+REAL_NE_013,kha,police_advisory,news,advisory text in Khasi press,True,0.0,0,0.8662,1,0.3765,0,0.8129,1,0.1909,0
+REAL_NE_014,kha,police_advisory,news,direct police quote,True,0.0,0,0.8656,1,0.2606,0,0.6439,1,0.138,0
+REAL_NE_015,en,utility_advisory,twitter,official tweet as quoted,True,0.0,0,0.9995,1,0.2767,0,0.5775,1,0.4459,0
+REAL_NE_016,en,utility_advisory,twitter,official statement as quoted,True,0.0,0,0.8664,1,0.3443,0,0.5686,1,0.4902,0
+REAL_NE_017,en,police_advisory,news,direct police quote,True,0.0,0,0.3412,0,0.3124,0,0.5111,1,0.3021,0
+REAL_NE_018,en,police_advisory,social_media,direct police quote,True,0.0,0,0.8663,1,0.1493,0,0.1333,0,0.4124,0
+REAL_NE_019,en,police_advisory,social_media,direct police quote,True,0.0,0,0.8655,1,0.2176,0,0.4658,0,0.3089,0
